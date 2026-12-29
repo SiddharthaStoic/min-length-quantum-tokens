@@ -104,7 +104,7 @@ If you use this work, please cite it using [CITATION.cff](CITATION.cff).
 
 ## AI use
 
-Claude (Anthropic; Claude Opus 5.5 and 5.6) was used as a research assistant: to explore project ideas, search and summarise the literature, write and test the simulation code, run the numerical analysis, and draft figures and text. I chose the research question, directed and reviewed each stage, and checked the results and sources. I am responsible for the project's claims and conclusions.
+Claude (Anthropic) helped write the code and carry out the analysis. All numbers come from the code and CSVs in this project, and the papers were checked as described in PAPERS.md.
 
 ## License
 
