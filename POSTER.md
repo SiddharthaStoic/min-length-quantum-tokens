@@ -42,4 +42,4 @@ We compiled the keys for offline noise models of three IBM chips (Kingston, Tori
 
 Software: Qiskit 2.2.3, Qiskit Aer 0.18.4, qiskit-ibm-runtime 0.47.0 (offline fake backends), NumPy, SciPy, CVXPY, Matplotlib. Every number comes from `python run_all.py`; the assumptions are in ASSUMPTIONS.md.
 
-**AI use.** Claude (Anthropic) helped write the code and carry out the analysis. All numbers come from the code and CSVs in this project, and the papers were checked as described in PAPERS.md.
+**AI use.** Claude (Anthropic; Claude Opus 5.5 and 5.6) was used as a research assistant: to explore project ideas, search and summarise the literature, write and test the simulation code, run the numerical analysis, and draft figures and text. I chose the research question, directed and reviewed each stage, and checked the results and sources. I am responsible for the project's claims and conclusions.
