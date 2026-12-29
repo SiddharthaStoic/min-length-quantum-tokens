@@ -1,0 +1,2 @@
+n,p,quantity,exact,first_successes,first_trials,first_p_value,new_successes,new_trials,new_estimate,new_ci95_low,new_ci95_high,new_p_value
+32,0.02,blind_guess_valid,1.5258556235409006e-05,14,200000,4.1196795843641185e-06,27,2000000,1.35e-05,9.278474890554884e-06,1.964219897100333e-05,0.5871760343703507

@@ -1,0 +1,16 @@
+honest_target,attack_target,attack_model,token,attack_is,shortest_n,k,max_bit_flip_rate,max_rate_without_lucky_term,every_lower_rate_works
+0.9,0.01,coset_guess_noisy,coset,"measure honestly, then guess; attacker has the same noise",14,7,0.0075590674682251,0.007497503559252716,True
+0.9,0.01,coset_guess_noiseless,coset,"measure honestly, then guess; attacker noiseless",14,7,0.0075590674682251,0.007497503559252716,True
+0.9,0.01,coset_optimal,coset,"best possible attack (Stage 3, exact)",16,8,0.006590352593182525,0.006563398416385313,True
+0.9,0.01,subspace_guess_noisy,subspace,"measure honestly, then orthogonal guess; same noise",16,8,0.006346262923655699,0.006320355513643738,True
+0.9,0.01,subspace_guess_noiseless,subspace,"measure honestly, then orthogonal guess; noiseless",16,8,0.006346262923655699,0.006320355513643738,True
+0.95,0.01,coset_guess_noisy,coset,"measure honestly, then guess; attacker has the same noise",14,7,0.003686371669881283,0.0036571031913835705,True
+0.95,0.01,coset_guess_noiseless,coset,"measure honestly, then guess; attacker noiseless",14,7,0.003686371669881283,0.0036571031913835705,True
+0.95,0.01,coset_optimal,coset,"best possible attack (Stage 3, exact)",16,8,0.0032135073239052403,0.0032006977101884937,True
+0.95,0.01,subspace_guess_noisy,subspace,"measure honestly, then orthogonal guess; same noise",16,8,0.0029686437900511287,0.00295683212732889,True
+0.95,0.01,subspace_guess_noiseless,subspace,"measure honestly, then orthogonal guess; noiseless",16,8,0.0029686437900511287,0.00295683212732889,True
+0.9,0.001,coset_guess_noisy,coset,"measure honestly, then guess; attacker has the same noise",20,10,0.005259571189149659,0.005254174069468931,True
+0.9,0.001,coset_guess_noiseless,coset,"measure honestly, then guess; attacker noiseless",20,10,0.005259571189149659,0.005254174069468931,True
+0.9,0.001,coset_optimal,coset,"best possible attack (Stage 3, exact)",22,11,0.004780119173378283,0.0047776648249475695,True
+0.9,0.001,subspace_guess_noisy,subspace,"measure honestly, then orthogonal guess; same noise",22,11,0.00475801303954837,0.004755570621328475,True
+0.9,0.001,subspace_guess_noiseless,subspace,"measure honestly, then orthogonal guess; noiseless",22,11,0.00475801303954837,0.004755570621328475,True

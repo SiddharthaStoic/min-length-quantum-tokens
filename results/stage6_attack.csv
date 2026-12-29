@@ -1,0 +1,21 @@
+device,scenario,n,t,variant,keys,success,stage3_exact_optimum
+torino,all-to-all,2,0,noiseless,48,0.6666666666666677,0.6666666666666666
+torino,all-to-all,2,1,noiseless,48,1.0000000000000018,
+torino,all-to-all,2,0,"noisy token, perfect attacker",48,0.6655075765031252,0.6666666666666666
+torino,all-to-all,2,1,"noisy token, perfect attacker",48,0.9999999997685382,
+torino,all-to-all,2,0,"noisy token, perfect attacker (twirled)",48,0.6655403856567385,0.6666666666666666
+torino,all-to-all,2,1,"noisy token, perfect attacker (twirled)",48,1.0000000000000018,
+torino,all-to-all,2,0,"noisy token stored 20 us, perfect attacker",48,0.5959868751379234,0.6666666666666666
+torino,all-to-all,2,1,"noisy token stored 20 us, perfect attacker",48,0.9999999997685382,
+torino,all-to-all,2,0,"noisy token, attacker on the same noisy device",48,0.6312345415841841,0.6666666666666666
+torino,all-to-all,2,1,"noisy token, attacker on the same noisy device",48,0.9999999976853712,
+torino,all-to-all,4,0,noiseless,35,0.4000000000000013,0.4
+torino,all-to-all,4,1,noiseless,35,0.8571428571428604,
+torino,all-to-all,4,0,"noisy token, perfect attacker",35,0.397026479146334,0.4
+torino,all-to-all,4,1,"noisy token, perfect attacker",35,0.857140369360883,
+torino,all-to-all,4,0,"noisy token, perfect attacker (twirled)",35,0.3970464054070059,0.4
+torino,all-to-all,4,1,"noisy token, perfect attacker (twirled)",35,0.8571405601707055,
+torino,all-to-all,4,0,"noisy token stored 20 us, perfect attacker",35,0.31136799407795646,0.4
+torino,all-to-all,4,1,"noisy token stored 20 us, perfect attacker",35,0.8520628492148961,
+torino,all-to-all,4,0,"noisy token, attacker on the same noisy device",35,0.33276648083297394,0.4
+torino,all-to-all,4,1,"noisy token, attacker on the same noisy device",35,0.8504383603635739,

@@ -1,0 +1,18 @@
+token,n,method,label,value,formula_2_over_2k_plus_1,gap
+coset,2,"SDP, no symmetry assumed: dual certificate",upper bound (verified),0.6666666666666794,0.6666666666666666,1.27675647831893e-14
+coset,2,"SDP, no symmetry assumed: measurement found",lower bound (verified),0.6666666666666664,0.6666666666666666,2.220446049250313e-16
+coset,2,gate simulation of the optimal attack (every key); spread over keys 0.0e+00,exact for this attack,0.6666666666666666,0.6666666666666666,0.0
+coset,2,"largest eigenvalue, every subspace enumerated",exact (numerical eigenvalue),0.6666666666666666,0.6666666666666666,0.0
+coset,4,"SDP, no symmetry assumed: dual certificate",upper bound (verified),0.4000000000000025,0.4,2.4980018054066022e-15
+coset,4,"SDP, no symmetry assumed: measurement found",lower bound (verified),0.39999999999999974,0.4,2.7755575615628914e-16
+coset,4,gate simulation of the optimal attack (every key); spread over keys 0.0e+00,exact for this attack,0.4000000000000001,0.4,5.551115123125783e-17
+coset,4,"largest eigenvalue, every subspace enumerated",exact (numerical eigenvalue),0.4,0.4,0.0
+coset,6,"gate simulation of the optimal attack (every subspace, 4 shift pairs each); spread over keys 0.0e+00",exact for this attack,0.22222222222222207,0.2222222222222222,1.3877787807814457e-16
+coset,6,"largest eigenvalue, every subspace enumerated",exact (numerical eigenvalue),0.2222222222222222,0.2222222222222222,0.0
+coset,8,"largest eigenvalue, every subspace enumerated",exact (numerical eigenvalue),0.11764705882352941,0.11764705882352941,0.0
+subspace,2,"SDP, no symmetry assumed: dual certificate",upper bound (verified),0.888888888889695,,
+subspace,2,"SDP, no symmetry assumed: measurement found",lower bound (verified),0.8888888888888884,,
+subspace,4,"SDP, no symmetry assumed: dual certificate",upper bound (verified),0.5637748889123896,,
+subspace,4,"SDP, no symmetry assumed: measurement found",lower bound (verified),0.5637748889122665,,
+subspace,2,"measure honestly, then orthogonal guess (Stage 2)",exact,0.5,,
+subspace,4,"measure honestly, then orthogonal guess (Stage 2)",exact,0.32142857142857145,,

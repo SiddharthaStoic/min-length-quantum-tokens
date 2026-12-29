@@ -1,0 +1,13 @@
+device,scenario,n,t,sign,qubits_used,two_qubit_gates,prep_and_measure_time_us
+torino,all-to-all,76,2,0,76.0,0.0,0.03200000000000001
+torino,all-to-all,76,2,1,76.0,0.0,0.06400000000000002
+kingston,all-to-all,76,2,0,76.0,0.0,0.03200000000000001
+kingston,all-to-all,76,2,1,76.0,0.0,0.06400000000000002
+sherbrooke,all-to-all,76,2,0,76.0,0.0,0.056888888888888864
+sherbrooke,all-to-all,76,2,1,76.0,0.0,0.11377777777777773
+torino,device,76,2,0,76.0,0.0,0.053333333333333344
+torino,device,76,2,1,76.0,0.0,0.10666666666666669
+kingston,device,76,2,0,76.0,0.0,0.03200000000000001
+kingston,device,76,2,1,76.0,0.0,0.06400000000000002
+sherbrooke,device,76,2,0,76.0,0.0,0.056888888888888864
+sherbrooke,device,76,2,1,76.0,0.0,0.11377777777777773

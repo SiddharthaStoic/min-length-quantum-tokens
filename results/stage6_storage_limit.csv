@@ -1,0 +1,121 @@
+device,scenario,n,t,error_factor,honest_target,accept_at_storage_0,longest_storage_s
+kingston,all-to-all,26,1,0.0,0.9,1.0,5.9509581291589715e-06
+kingston,all-to-all,26,1,0.0,0.95,1.0,4.014641074662459e-06
+kingston,all-to-all,26,1,0.1,0.9,0.9939666666666667,5.264982061047317e-06
+kingston,all-to-all,26,1,0.1,0.95,0.9939666666666667,3.2548201640152322e-06
+kingston,all-to-all,26,1,0.25,0.9,0.9833333333333334,4.429757655263716e-06
+kingston,all-to-all,26,1,0.25,0.95,0.9833333333333334,2.457749601789256e-06
+kingston,all-to-all,26,1,0.5,0.9,0.9577,2.884031503126605e-06
+kingston,all-to-all,26,1,0.5,0.95,0.9577,4.5364530228690233e-07
+kingston,all-to-all,26,1,1.0,0.9,0.896,fails before storage
+kingston,all-to-all,26,1,1.0,0.95,0.896,fails before storage
+kingston,all-to-all,34,2,0.0,0.9,1.0,9.761455147665153e-06
+kingston,all-to-all,34,2,0.0,0.95,1.0,6.980451197397304e-06
+kingston,all-to-all,34,2,0.1,0.9,0.9931333333333333,8.7088690240397e-06
+kingston,all-to-all,34,2,0.1,0.95,0.9931333333333333,6.185974345436785e-06
+kingston,all-to-all,34,2,0.25,0.9,0.9836999999999999,7.527775638141653e-06
+kingston,all-to-all,34,2,0.25,0.95,0.9836999999999999,4.601052013467837e-06
+kingston,all-to-all,34,2,0.5,0.9,0.9645999999999999,5.636824101428089e-06
+kingston,all-to-all,34,2,0.5,0.95,0.9645999999999999,2.137502060531225e-06
+kingston,all-to-all,34,2,1.0,0.9,0.9155333333333334,1.444218911184651e-06
+kingston,all-to-all,34,2,1.0,0.95,0.9155333333333334,fails before storage
+kingston,device,26,1,0.0,0.9,1.0,4.112376368034977e-06
+kingston,device,26,1,0.0,0.95,1.0,2.6782105234917896e-06
+kingston,device,26,1,0.1,0.9,0.8834333333333334,fails before storage
+kingston,device,26,1,0.1,0.95,0.8834333333333334,fails before storage
+kingston,device,26,1,0.25,0.9,0.6983666666666667,fails before storage
+kingston,device,26,1,0.25,0.95,0.6983666666666667,fails before storage
+kingston,device,26,1,0.5,0.9,0.44416666666666665,fails before storage
+kingston,device,26,1,0.5,0.95,0.44416666666666665,fails before storage
+kingston,device,26,1,1.0,0.9,0.16243333333333335,fails before storage
+kingston,device,26,1,1.0,0.95,0.16243333333333335,fails before storage
+kingston,device,34,2,0.0,0.9,1.0,6.554499019462401e-06
+kingston,device,34,2,0.0,0.95,1.0,4.62842814701814e-06
+kingston,device,34,2,0.1,0.9,0.8228333333333334,fails before storage
+kingston,device,34,2,0.1,0.95,0.8228333333333334,fails before storage
+kingston,device,34,2,0.25,0.9,0.5552333333333334,fails before storage
+kingston,device,34,2,0.25,0.95,0.5552333333333334,fails before storage
+kingston,device,34,2,0.5,0.9,0.24629999999999996,fails before storage
+kingston,device,34,2,0.5,0.95,0.24629999999999996,fails before storage
+kingston,device,34,2,1.0,0.9,0.041299999999999996,fails before storage
+kingston,device,34,2,1.0,0.95,0.041299999999999996,fails before storage
+sherbrooke,all-to-all,26,1,0.0,0.9,1.0,6.93997689682373e-06
+sherbrooke,all-to-all,26,1,0.0,0.95,1.0,4.5918741682813635e-06
+sherbrooke,all-to-all,26,1,0.1,0.9,0.9670333333333332,4.489922098928565e-06
+sherbrooke,all-to-all,26,1,0.1,0.95,0.9670333333333332,1.622489213279005e-06
+sherbrooke,all-to-all,26,1,0.25,0.9,0.8991999999999999,fails before storage
+sherbrooke,all-to-all,26,1,0.25,0.95,0.8991999999999999,fails before storage
+sherbrooke,all-to-all,26,1,0.5,0.9,0.7829,fails before storage
+sherbrooke,all-to-all,26,1,0.5,0.95,0.7829,fails before storage
+sherbrooke,all-to-all,26,1,1.0,0.9,0.5481999999999999,fails before storage
+sherbrooke,all-to-all,26,1,1.0,0.95,0.5481999999999999,fails before storage
+sherbrooke,all-to-all,34,2,0.0,0.9,1.0,1.1114550204363053e-05
+sherbrooke,all-to-all,34,2,0.0,0.95,1.0,8.094323097959654e-06
+sherbrooke,all-to-all,34,2,0.1,0.9,0.9557333333333334,6.975359435537298e-06
+sherbrooke,all-to-all,34,2,0.1,0.95,0.9557333333333334,1.6944636553459122e-06
+sherbrooke,all-to-all,34,2,0.25,0.9,0.8841333333333333,fails before storage
+sherbrooke,all-to-all,34,2,0.25,0.95,0.8841333333333333,fails before storage
+sherbrooke,all-to-all,34,2,0.5,0.9,0.7543666666666667,fails before storage
+sherbrooke,all-to-all,34,2,0.5,0.95,0.7543666666666667,fails before storage
+sherbrooke,all-to-all,34,2,1.0,0.9,0.4894666666666667,fails before storage
+sherbrooke,all-to-all,34,2,1.0,0.95,0.4894666666666667,fails before storage
+sherbrooke,device,26,1,0.0,0.9,1.0,4.7980385415335516e-06
+sherbrooke,device,26,1,0.0,0.95,1.0,3.1575221457640284e-06
+sherbrooke,device,26,1,0.1,0.9,0.6397666666666667,fails before storage
+sherbrooke,device,26,1,0.1,0.95,0.6397666666666667,fails before storage
+sherbrooke,device,26,1,0.25,0.9,0.27566666666666667,fails before storage
+sherbrooke,device,26,1,0.25,0.95,0.27566666666666667,fails before storage
+sherbrooke,device,26,1,0.5,0.9,0.06016666666666667,fails before storage
+sherbrooke,device,26,1,0.5,0.95,0.06016666666666667,fails before storage
+sherbrooke,device,26,1,1.0,0.9,0.0065,fails before storage
+sherbrooke,device,26,1,1.0,0.95,0.0065,fails before storage
+sherbrooke,device,34,2,0.0,0.9,1.0,7.049532791403509e-06
+sherbrooke,device,34,2,0.0,0.95,1.0,5.062926826042353e-06
+sherbrooke,device,34,2,0.1,0.9,0.3979,fails before storage
+sherbrooke,device,34,2,0.1,0.95,0.3979,fails before storage
+sherbrooke,device,34,2,0.25,0.9,0.06553333333333333,fails before storage
+sherbrooke,device,34,2,0.25,0.95,0.06553333333333333,fails before storage
+sherbrooke,device,34,2,0.5,0.9,0.007733333333333334,fails before storage
+sherbrooke,device,34,2,0.5,0.95,0.007733333333333334,fails before storage
+sherbrooke,device,34,2,1.0,0.9,0.004233333333333333,fails before storage
+sherbrooke,device,34,2,1.0,0.95,0.004233333333333333,fails before storage
+torino,all-to-all,26,1,0.0,0.9,1.0,5.905845090334057e-06
+torino,all-to-all,26,1,0.0,0.95,1.0,3.984206873187917e-06
+torino,all-to-all,26,1,0.1,0.9,0.9833666666666666,4.474501130801422e-06
+torino,all-to-all,26,1,0.1,0.95,0.9833666666666666,2.3787926565851516e-06
+torino,all-to-all,26,1,0.25,0.9,0.9487666666666668,2.5542659953660837e-06
+torino,all-to-all,26,1,0.25,0.95,0.9487666666666668,fails before storage
+torino,all-to-all,26,1,0.5,0.9,0.8789333333333333,fails before storage
+torino,all-to-all,26,1,0.5,0.95,0.8789333333333333,fails before storage
+torino,all-to-all,26,1,1.0,0.9,0.7146333333333333,fails before storage
+torino,all-to-all,26,1,1.0,0.95,0.7146333333333333,fails before storage
+torino,all-to-all,34,2,0.0,0.9,1.0,9.386492958912981e-06
+torino,all-to-all,34,2,0.0,0.95,1.0,6.888980389963906e-06
+torino,all-to-all,34,2,0.1,0.9,0.9784,7.335488539302214e-06
+torino,all-to-all,34,2,0.1,0.95,0.9784,4.445872351837978e-06
+torino,all-to-all,34,2,0.25,0.9,0.9421333333333335,4.3917618030147295e-06
+torino,all-to-all,34,2,0.25,0.95,0.9421333333333335,fails before storage
+torino,all-to-all,34,2,0.5,0.9,0.8760333333333333,fails before storage
+torino,all-to-all,34,2,0.5,0.95,0.8760333333333333,fails before storage
+torino,all-to-all,34,2,1.0,0.9,0.7094666666666667,fails before storage
+torino,all-to-all,34,2,1.0,0.95,0.7094666666666667,fails before storage
+torino,device,26,1,0.0,0.9,1.0,4.6973484917090646e-06
+torino,device,26,1,0.0,0.95,1.0,3.1205016923011035e-06
+torino,device,26,1,0.1,0.9,0.8328333333333333,fails before storage
+torino,device,26,1,0.1,0.95,0.8328333333333333,fails before storage
+torino,device,26,1,0.25,0.9,0.5846333333333332,fails before storage
+torino,device,26,1,0.25,0.95,0.5846333333333332,fails before storage
+torino,device,26,1,0.5,0.9,0.3035666666666667,fails before storage
+torino,device,26,1,0.5,0.95,0.3035666666666667,fails before storage
+torino,device,26,1,1.0,0.9,0.07153333333333334,fails before storage
+torino,device,26,1,1.0,0.95,0.07153333333333334,fails before storage
+torino,device,34,2,0.0,0.9,1.0,7.059826232445217e-06
+torino,device,34,2,0.0,0.95,1.0,5.13644715334558e-06
+torino,device,34,2,0.1,0.9,0.6985666666666667,fails before storage
+torino,device,34,2,0.1,0.95,0.6985666666666667,fails before storage
+torino,device,34,2,0.25,0.9,0.3428333333333333,fails before storage
+torino,device,34,2,0.25,0.95,0.3428333333333333,fails before storage
+torino,device,34,2,0.5,0.9,0.08356666666666666,fails before storage
+torino,device,34,2,0.5,0.95,0.08356666666666666,fails before storage
+torino,device,34,2,1.0,0.9,0.0092,fails before storage
+torino,device,34,2,1.0,0.95,0.0092,fails before storage

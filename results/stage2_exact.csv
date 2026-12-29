@@ -1,0 +1,769 @@
+n,p,token,honest,simple_attack,simple_attack_is
+2,0.0,subspace_reject_zero,0.5,0.5,orthogonal guess (Stage 1 informed)
+2,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+2,0.0,coset,1.0,0.5,any guess (orthogonal gives no gain)
+2,0.0,coset_reject_zero,0.75,0.375,any nonzero guess
+4,0.0,subspace_reject_zero,0.75,0.32142857142857145,orthogonal guess (Stage 1 informed)
+4,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+4,0.0,coset,1.0,0.25,any guess (orthogonal gives no gain)
+4,0.0,coset_reject_zero,0.9375,0.234375,any nonzero guess
+6,0.0,subspace_reject_zero,0.875,0.1975806451612903,orthogonal guess (Stage 1 informed)
+6,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+6,0.0,coset,1.0,0.125,any guess (orthogonal gives no gain)
+6,0.0,coset_reject_zero,0.984375,0.123046875,any nonzero guess
+8,0.0,subspace_reject_zero,0.9375,0.11072834645669291,orthogonal guess (Stage 1 informed)
+8,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+8,0.0,coset,1.0,0.0625,any guess (orthogonal gives no gain)
+8,0.0,coset_reject_zero,0.99609375,0.062255859375,any nonzero guess
+10,0.0,subspace_reject_zero,0.96875,0.05876956947162427,orthogonal guess (Stage 1 informed)
+10,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+10,0.0,coset,1.0,0.03125,any guess (orthogonal gives no gain)
+10,0.0,coset_reject_zero,0.9990234375,0.031219482421875,any nonzero guess
+12,0.0,subspace_reject_zero,0.984375,0.03029585979482169,orthogonal guess (Stage 1 informed)
+12,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+12,0.0,coset,1.0,0.015625,any guess (orthogonal gives no gain)
+12,0.0,coset_reject_zero,0.999755859375,0.015621185302734375,any nonzero guess
+14,0.0,subspace_reject_zero,0.9921875,0.015383690941277011,orthogonal guess (Stage 1 informed)
+14,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+14,0.0,coset,1.0,0.0078125,any guess (orthogonal gives no gain)
+14,0.0,coset_reject_zero,0.99993896484375,0.007812023162841797,any nonzero guess
+16,0.0,subspace_reject_zero,0.99609375,0.0077518206198309274,orthogonal guess (Stage 1 informed)
+16,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+16,0.0,coset,1.0,0.00390625,any guess (orthogonal gives no gain)
+16,0.0,coset_reject_zero,0.9999847412109375,0.0039061903953552246,any nonzero guess
+18,0.0,subspace_reject_zero,0.998046875,0.0038910357983459347,orthogonal guess (Stage 1 informed)
+18,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+18,0.0,coset,1.0,0.001953125,any guess (orthogonal gives no gain)
+18,0.0,coset_reject_zero,0.9999961853027344,0.001953117549419403,any nonzero guess
+20,0.0,subspace_reject_zero,0.9990234375,0.0019493158834045093,orthogonal guess (Stage 1 informed)
+20,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+20,0.0,coset,1.0,0.0009765625,any guess (orthogonal gives no gain)
+20,0.0,coset_reject_zero,0.9999990463256836,0.0009765615686774254,any nonzero guess
+22,0.0,subspace_reject_zero,0.99951171875,0.0009756095237211102,orthogonal guess (Stage 1 informed)
+22,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+22,0.0,coset,1.0,0.00048828125,any guess (orthogonal gives no gain)
+22,0.0,coset_reject_zero,0.9999997615814209,0.0004882811335846782,any nonzero guess
+24,0.0,subspace_reject_zero,0.999755859375,0.0004880429187039785,orthogonal guess (Stage 1 informed)
+24,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+24,0.0,coset,1.0,0.000244140625,any guess (orthogonal gives no gain)
+24,0.0,coset_reject_zero,0.9999999403953552,0.00024414061044808477,any nonzero guess
+26,0.0,subspace_reject_zero,0.9998779296875,0.000244081031267385,orthogonal guess (Stage 1 informed)
+26,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+26,0.0,coset,1.0,0.0001220703125,any guess (orthogonal gives no gain)
+26,0.0,coset_reject_zero,0.9999999850988388,0.0001220703106810106,any nonzero guess
+28,0.0,subspace_reject_zero,0.99993896484375,0.0001220554127029372,orthogonal guess (Stage 1 informed)
+28,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+28,0.0,coset,1.0,6.103515625e-05,any guess (orthogonal gives no gain)
+28,0.0,coset_reject_zero,0.9999999962747097,6.1035156022626325e-05,any nonzero guess
+30,0.0,subspace_reject_zero,0.999969482421875,6.1031431130224856e-05,orthogonal guess (Stage 1 informed)
+30,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+30,0.0,coset,1.0,3.0517578125e-05,any guess (orthogonal gives no gain)
+30,0.0,coset_reject_zero,0.9999999990686774,3.051757809657829e-05,any nonzero guess
+32,0.0,subspace_reject_zero,0.9999847412109375,3.0516646823741233e-05,orthogonal guess (Stage 1 informed)
+32,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+32,0.0,coset,1.0,1.52587890625e-05,any guess (orthogonal gives no gain)
+32,0.0,coset_reject_zero,0.9999999997671694,1.5258789058947286e-05,any nonzero guess
+34,0.0,subspace_reject_zero,0.9999923706054688,1.5258556234520854e-05,orthogonal guess (Stage 1 informed)
+34,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+34,0.0,coset,1.0,7.62939453125e-06,any guess (orthogonal gives no gain)
+34,0.0,coset_reject_zero,0.9999999999417923,7.629394530805911e-06,any nonzero guess
+36,0.0,subspace_reject_zero,0.9999961853027344,7.629336323922152e-06,orthogonal guess (Stage 1 informed)
+36,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+36,0.0,coset,1.0,3.814697265625e-06,any guess (orthogonal gives no gain)
+36,0.0,coset_reject_zero,0.9999999999854481,3.814697265569489e-06,any nonzero guess
+38,0.0,subspace_reject_zero,0.9999980926513672,3.814682713751405e-06,orthogonal guess (Stage 1 informed)
+38,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+38,0.0,coset,1.0,1.9073486328125e-06,any guess (orthogonal gives no gain)
+38,0.0,coset_reject_zero,0.999999999996362,1.9073486328055611e-06,any nonzero guess
+40,0.0,subspace_reject_zero,0.9999990463256836,1.907344994838897e-06,orthogonal guess (Stage 1 informed)
+40,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+40,0.0,coset,1.0,9.5367431640625e-07,any guess (orthogonal gives no gain)
+40,0.0,coset_reject_zero,0.9999999999990905,9.536743164053826e-07,any nonzero guess
+42,0.0,subspace_reject_zero,0.9999995231628418,9.536734069121987e-07,orthogonal guess (Stage 1 informed)
+42,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+42,0.0,coset,1.0,4.76837158203125e-07,any guess (orthogonal gives no gain)
+42,0.0,coset_reject_zero,0.9999999999997726,4.768371582030166e-07,any nonzero guess
+44,0.0,subspace_reject_zero,0.9999997615814209,4.7683693082953087e-07,orthogonal guess (Stage 1 informed)
+44,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+44,0.0,coset,1.0,2.384185791015625e-07,any guess (orthogonal gives no gain)
+44,0.0,coset_reject_zero,0.9999999999999432,2.3841857910154895e-07,any nonzero guess
+46,0.0,subspace_reject_zero,0.9999998807907104,2.384185222581538e-07,orthogonal guess (Stage 1 informed)
+46,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+46,0.0,coset,1.0,1.1920928955078125e-07,any guess (orthogonal gives no gain)
+46,0.0,coset_reject_zero,0.9999999999999858,1.1920928955077956e-07,any nonzero guess
+48,0.0,subspace_reject_zero,0.9999999403953552,1.192092753399278e-07,orthogonal guess (Stage 1 informed)
+48,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+48,0.0,coset,1.0,5.960464477539063e-08,any guess (orthogonal gives no gain)
+48,0.0,coset_reject_zero,0.9999999999999964,5.960464477539041e-08,any nonzero guess
+50,0.0,subspace_reject_zero,0.9999999701976776,5.9604641222677105e-08,orthogonal guess (Stage 1 informed)
+50,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+50,0.0,coset,1.0,2.9802322387695312e-08,any guess (orthogonal gives no gain)
+50,0.0,coset_reject_zero,0.9999999999999991,2.9802322387695286e-08,any nonzero guess
+52,0.0,subspace_reject_zero,0.9999999850988388,2.9802321499516913e-08,orthogonal guess (Stage 1 informed)
+52,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+52,0.0,coset,1.0,1.4901161193847656e-08,any guess (orthogonal gives no gain)
+52,0.0,coset_reject_zero,0.9999999999999998,1.4901161193847653e-08,any nonzero guess
+54,0.0,subspace_reject_zero,0.9999999925494194,1.4901160971803053e-08,orthogonal guess (Stage 1 informed)
+54,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+54,0.0,coset,1.0,7.450580596923828e-09,any guess (orthogonal gives no gain)
+54,0.0,coset_reject_zero,1.0,7.450580596923828e-09,any nonzero guess
+56,0.0,subspace_reject_zero,0.9999999962747097,7.450580541412677e-09,orthogonal guess (Stage 1 informed)
+56,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+56,0.0,coset,1.0,3.725290298461914e-09,any guess (orthogonal gives no gain)
+56,0.0,coset_reject_zero,1.0,3.725290298461914e-09,any nonzero guess
+58,0.0,subspace_reject_zero,0.9999999981373549,3.7252902845841263e-09,orthogonal guess (Stage 1 informed)
+58,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+58,0.0,coset,1.0,1.862645149230957e-09,any guess (orthogonal gives no gain)
+58,0.0,coset_reject_zero,1.0,1.862645149230957e-09,any nonzero guess
+60,0.0,subspace_reject_zero,0.9999999990686774,1.86264514576151e-09,orthogonal guess (Stage 1 informed)
+60,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+60,0.0,coset,1.0,9.313225746154785e-10,any guess (orthogonal gives no gain)
+60,0.0,coset_reject_zero,1.0,9.313225746154785e-10,any nonzero guess
+62,0.0,subspace_reject_zero,0.9999999995343387,9.313225737481168e-10,orthogonal guess (Stage 1 informed)
+62,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+62,0.0,coset,1.0,4.656612873077393e-10,any guess (orthogonal gives no gain)
+62,0.0,coset_reject_zero,1.0,4.656612873077393e-10,any nonzero guess
+64,0.0,subspace_reject_zero,0.9999999997671694,4.656612870908988e-10,orthogonal guess (Stage 1 informed)
+64,0.0,subspace_accept_zero,1.0,1.0,submit 0...0 twice
+64,0.0,coset,1.0,2.3283064365386963e-10,any guess (orthogonal gives no gain)
+64,0.0,coset_reject_zero,1.0,2.3283064365386963e-10,any nonzero guess
+2,0.005,subspace_reject_zero,0.49667500000000003,0.49667500000000003,orthogonal guess (Stage 1 informed)
+2,0.005,subspace_accept_zero,0.9933500000000001,1.0,submit 0...0 twice
+2,0.005,coset,0.9933500000000001,0.49667500000000003,any guess (orthogonal gives no gain)
+2,0.005,coset_reject_zero,0.7450125000000001,0.37250625000000004,any nonzero guess
+4,0.005,subspace_reject_zero,0.738089700375,0.3163241573035714,orthogonal guess (Stage 1 informed)
+4,0.005,subspace_accept_zero,0.9841196004999999,1.0,submit 0...0 twice
+4,0.005,coset,0.9841196004999999,0.24602990012499998,any guess (orthogonal gives no gain)
+4,0.005,coset_reject_zero,0.9226121254687499,0.23065303136718748,any nonzero guess
+6,0.005,subspace_reject_zero,0.8519563961659844,0.19237725074715775,orthogonal guess (Stage 1 informed)
+6,0.005,subspace_accept_zero,0.973664452761125,1.0,submit 0...0 twice
+6,0.005,coset,0.973664452761125,0.12170805659514063,any guess (orthogonal gives no gain)
+6,0.005,coset_reject_zero,0.9584509456867324,0.11980636821084155,any nonzero guess
+8,0.005,subspace_reject_zero,0.9028173913900914,0.10663197536103443,orthogonal guess (Stage 1 informed)
+8,0.005,subspace_accept_zero,0.9630052174827641,1.0,submit 0...0 twice
+8,0.005,coset,0.9630052174827641,0.06018782609267276,any guess (orthogonal gives no gain)
+8,0.005,coset_reject_zero,0.9592434783519721,0.059952717396998256,any nonzero guess
+10,0.005,subspace_reject_zero,0.9228231528617856,0.05598340066284805,orthogonal guess (Stage 1 informed)
+10,0.005,subspace_accept_zero,0.9525916416637787,1.0,submit 0...0 twice
+10,0.005,coset,0.9525916416637787,0.029768488801993086,any guess (orthogonal gives no gain)
+10,0.005,coset_reject_zero,0.9516613763887165,0.02973941801214739,any nonzero guess
+12,0.005,subspace_reject_zero,0.9277940282400872,0.028554481572606493,orthogonal guess (Stage 1 informed)
+12,0.005,subspace_accept_zero,0.9425209175772314,1.0,submit 0...0 twice
+12,0.005,coset,0.9425209175772314,0.014726889337144241,any guess (orthogonal gives no gain)
+12,0.005,coset_reject_zero,0.9422908099313385,0.014723293905177164,any nonzero guess
+14,0.005,subspace_reject_zero,0.9254683152384219,0.014349221833143643,orthogonal guess (Stage 1 informed)
+14,0.005,subspace_accept_zero,0.9327554673269134,1.0,submit 0...0 twice
+14,0.005,coset,0.9327554673269134,0.007287152088491511,any guess (orthogonal gives no gain)
+14,0.005,coset_reject_zero,0.932698536451222,0.007286707316025172,any nonzero guess
+16,0.005,subspace_reject_zero,0.91962463176432,0.007156721124909256,orthogonal guess (Stage 1 informed)
+16,0.005,subspace_accept_zero,0.9232310028692781,1.0,submit 0...0 twice
+16,0.005,coset,0.9232310028692781,0.0036063711049581174,any guess (orthogonal gives no gain)
+16,0.005,coset_reject_zero,0.9232169154821493,0.003606316076102146,any nonzero guess
+18,0.005,subspace_reject_zero,0.912108116232817,0.003555990626415984,orthogonal guess (Stage 1 informed)
+18,0.005,subspace_accept_zero,0.9138930636227051,1.0,submit 0...0 twice
+18,0.005,coset,0.9138930636227051,0.0017849473898880958,any guess (orthogonal gives no gain)
+18,0.005,coset_reject_zero,0.9138895773973342,0.0017849405808541684,any nonzero guess
+20,0.005,subspace_reject_zero,0.9038200436667647,0.0017635529865724312,orthogonal guess (Stage 1 informed)
+20,0.005,subspace_accept_zero,0.9047035432206911,1.0,submit 0...0 twice
+20,0.005,coset,0.9047035432206911,0.0008834995539264562,any guess (orthogonal gives no gain)
+20,0.005,coset_reject_zero,0.904702680428158,0.0008834987113556231,any nonzero guess
+22,0.005,subspace_reject_zero,0.8952006255495357,0.0008737929126228391,orthogonal guess (Stage 1 informed)
+22,0.005,subspace_accept_zero,0.895637948766707,1.0,submit 0...0 twice
+22,0.005,coset,0.895637948766707,0.00043732321717124365,any guess (orthogonal gives no gain)
+22,0.005,coset_reject_zero,0.8956377352299798,0.0004373231129052636,any nonzero guess
+24,0.005,subspace_reject_zero,0.886464701333227,0.0004327384692070524,orthogonal guess (Stage 1 informed)
+24,0.005,subspace_accept_zero,0.8866811762297674,1.0,submit 0...0 twice
+24,0.005,coset,0.8866811762297674,0.00021647489654047055,any guess (orthogonal gives no gain)
+24,0.005,coset_reject_zero,0.8866811233794508,0.00021647488363756124,any nonzero guess
+26,0.005,subspace_reject_zero,0.8777168995329367,0.00021426020080847995,orthogonal guess (Stage 1 informed)
+26,0.005,subspace_accept_zero,0.877824055789747,1.0,submit 0...0 twice
+26,0.005,coset,0.877824055789747,0.00010715625681027185,any guess (orthogonal gives no gain)
+26,0.005,coset_reject_zero,0.8778240427091493,0.0001071562552135192,any nonzero guess
+28,0.005,subspace_reject_zero,0.8690079441551931,0.00010607359748458957,orthogonal guess (Stage 1 informed)
+28,0.005,subspace_accept_zero,0.8690609874283516,1.0,submit 0...0 twice
+28,0.005,coset,0.8690609874283516,5.3043273158468725e-05,any guess (orthogonal gives no gain)
+28,0.005,coset_reject_zero,0.8690609841908471,5.304327296086713e-05,any nonzero guess
+30,0.005,subspace_reject_zero,0.8603621955491857,5.251073858527636e-05,orthogonal guess (Stage 1 informed)
+30,0.005,subspace_accept_zero,0.8603884525210034,1.0,submit 0...0 twice
+30,0.005,coset,0.8603884525210034,2.6256971817657574e-05,any guess (orthogonal gives no gain)
+30,0.005,coset_reject_zero,0.8603884517197042,2.6256971793203865e-05,any nonzero guess
+32,0.005,subspace_reject_zero,0.851791123390603,2.59942055202077e-05,orthogonal guess (Stage 1 informed)
+32,0.005,subspace_accept_zero,0.8518041208900062,1.0,submit 0...0 twice
+32,0.005,coset,0.8518041208900062,1.2997499403228855e-05,any guess (orthogonal gives no gain)
+32,0.005,coset_reject_zero,0.8518041206916801,1.2997499400202638e-05,any nonzero guess
+34,0.005,subspace_reject_zero,0.8432998976119368,1.2867637082557404e-05,orthogonal guess (Stage 1 informed)
+34,0.005,subspace_accept_zero,0.8433063315286508,1.0,submit 0...0 twice
+34,0.005,coset,0.8433063315286508,6.4339167139331875e-06,any guess (orthogonal gives no gain)
+34,0.005,coset_reject_zero,0.8433063314795639,6.433916713558685e-06,any nonzero guess
+36,0.005,subspace_reject_zero,0.8348906122818219,6.369685573205449e-06,orthogonal guess (Stage 1 informed)
+36,0.005,subspace_accept_zero,0.834893797148907,1.0,submit 0...0 twice
+36,0.005,coset,0.834893797148907,3.184867085071209e-06,any guess (orthogonal gives no gain)
+36,0.005,coset_reject_zero,0.8348937971367577,3.184867085024863e-06,any nonzero guess
+38,0.005,subspace_reject_zero,0.8265638622264357,3.1530848910789387e-06,orthogonal guess (Stage 1 informed)
+38,0.005,subspace_accept_zero,0.8265654387748953,1.0,submit 0...0 twice
+38,0.005,coset,0.8265654387748953,1.5765484595773607e-06,any guess (orthogonal gives no gain)
+38,0.005,coset_reject_zero,0.8265654387718883,1.5765484595716253e-06,any nonzero guess
+40,0.005,subspace_reject_zero,0.8183195138748962,1.5608191174813874e-06,orthogonal guess (Stage 1 informed)
+40,0.005,subspace_accept_zero,0.8183202942859434,1.0,submit 0...0 twice
+40,0.005,coset,0.8183202942859434,7.804110472545084e-07,any guess (orthogonal gives no gain)
+40,0.005,coset_reject_zero,0.8183202942851991,7.804110472537986e-07,any nonzero guess
+42,0.005,subspace_reject_zero,0.8101570820262615,7.726256329666416e-07,orthogonal guess (Stage 1 informed)
+42,0.005,subspace_accept_zero,0.8101574683394464,1.0,submit 0...0 twice
+42,0.005,coset,0.8101574683394464,3.863131849000198e-07,any guess (orthogonal gives no gain)
+42,0.005,coset_reject_zero,0.8101574683392622,3.86313184899932e-07,any nonzero guess
+44,0.005,subspace_reject_zero,0.8020759139306523,3.824595082764357e-07,orthogonal guess (Stage 1 informed)
+44,0.005,subspace_accept_zero,0.8020761051604975,1.0,submit 0...0 twice
+44,0.005,coset,0.8020761051604975,1.9122984532368125e-07,any guess (orthogonal gives no gain)
+44,0.005,coset_reject_zero,0.8020761051604519,1.9122984532367037e-07,any nonzero guess
+46,0.005,subspace_reject_zero,0.7940752791804626,1.8932227719291096e-07,orthogonal guess (Stage 1 informed)
+46,0.005,subspace_accept_zero,0.7940753738416237,1.0,submit 0...0 twice
+46,0.005,coset,0.7940753738416237,9.466116116543099e-08,any guess (orthogonal gives no gain)
+46,0.005,coset_reject_zero,0.7940753738416124,9.466116116542964e-08,any nonzero guess
+48,0.005,subspace_reject_zero,0.7861544135720229,9.371690353316949e-08,orthogonal guess (Stage 1 informed)
+48,0.005,subspace_accept_zero,0.7861544604304802,1.0,submit 0...0 twice
+48,0.005,coset,0.7861544604304802,4.685845735254766e-08,any guess (orthogonal gives no gain)
+48,0.005,coset_reject_zero,0.7861544604304774,4.685845735254749e-08,any nonzero guess
+50,0.005,subspace_reject_zero,0.7783125404799204,4.6391041116976764e-08,orthogonal guess (Stage 1 informed)
+50,0.005,subspace_accept_zero,0.7783125636754423,1.0,submit 0...0 twice
+50,0.005,coset,0.7783125636754423,2.3195521941049168e-08,any guess (orthogonal gives no gain)
+50,0.005,coset_reject_zero,0.7783125636754417,2.319552194104915e-08,any nonzero guess
+52,0.005,subspace_reject_zero,0.7705488812488968,2.296414583226514e-08,orthogonal guess (Stage 1 informed)
+52,0.005,subspace_accept_zero,0.77054889273097,1.0,submit 0...0 twice
+52,0.005,coset,0.77054889273097,1.1482073258325011e-08,any guess (orthogonal gives no gain)
+52,0.005,coset_reject_zero,0.7705488927309698,1.1482073258325008e-08,any nonzero guess
+54,0.005,subspace_reject_zero,0.7628626602240371,1.1367539384071044e-08,orthogonal guess (Stage 1 informed)
+54,0.005,subspace_accept_zero,0.7628626659078069,1.0,submit 0...0 twice
+54,0.005,coset,0.7628626659078069,5.683769776730291e-09,any guess (orthogonal gives no gain)
+54,0.005,coset_reject_zero,0.7628626659078069,5.683769776730291e-09,any nonzero guess
+56,0.005,subspace_reject_zero,0.7552531071644059,5.62707412504307e-09,orthogonal guess (Stage 1 informed)
+56,0.005,subspace_accept_zero,0.7552531099779429,1.0,submit 0...0 twice
+56,0.005,coset,0.7552531099779429,2.81353708348402e-09,any guess (orthogonal gives no gain)
+56,0.005,coset_reject_zero,0.7552531099779429,2.81353708348402e-09,any nonzero guess
+58,0.005,subspace_reject_zero,0.7477194583804275,2.7854720390874575e-09,orthogonal guess (Stage 1 informed)
+58,0.005,subspace_accept_zero,0.7477194597731636,1.0,submit 0...0 twice
+58,0.005,coset,0.7477194597731636,1.3927360247320748e-09,any guess (orthogonal gives no gain)
+58,0.005,coset_reject_zero,0.7477194597731636,1.3927360247320748e-09,any nonzero guess
+60,0.005,subspace_reject_zero,0.7402609572491836,1.3788434799011087e-09,orthogonal guess (Stage 1 informed)
+60,0.005,subspace_accept_zero,0.7402609579386054,1.0,submit 0...0 twice
+60,0.005,coset,0.7402609579386054,6.894217412347024e-10,any guess (orthogonal gives no gain)
+60,0.005,coset_reject_zero,0.7402609579386054,6.894217412347024e-10,any nonzero guess
+62,0.005,subspace_reject_zero,0.7328768544267965,6.825447586230227e-10,orthogonal guess (Stage 1 informed)
+62,0.005,subspace_accept_zero,0.7328768547680689,1.0,submit 0...0 twice
+62,0.005,coset,0.7328768547680689,3.41272379629346e-10,any guess (orthogonal gives no gain)
+62,0.005,coset_reject_zero,0.7328768547680689,3.41272379629346e-10,any nonzero guess
+64,0.005,subspace_reject_zero,0.7255664079135716,3.3786818745761995e-10,orthogonal guess (Stage 1 informed)
+64,0.005,subspace_accept_zero,0.7255664080825057,1.0,submit 0...0 twice
+64,0.005,coset,0.7255664080825057,1.6893409380747604e-10,any guess (orthogonal gives no gain)
+64,0.005,coset_reject_zero,0.7255664080825057,1.6893409380747604e-10,any nonzero guess
+2,0.01,subspace_reject_zero,0.4933666666666667,0.4933666666666667,orthogonal guess (Stage 1 informed)
+2,0.01,subspace_accept_zero,0.9867333333333334,1.0,submit 0...0 twice
+2,0.01,coset,0.9867333333333334,0.4933666666666667,any guess (orthogonal gives no gain)
+2,0.01,coset_reject_zero,0.74005,0.370025,any nonzero guess
+4,0.01,subspace_reject_zero,0.7263576059999999,0.3112961168571428,orthogonal guess (Stage 1 informed)
+4,0.01,subspace_accept_zero,0.9684768079999999,1.0,submit 0...0 twice
+4,0.01,coset,0.9684768079999999,0.24211920199999998,any guess (orthogonal gives no gain)
+4,0.01,coset_reject_zero,0.9079470074999999,0.22698675187499998,any nonzero guess
+6,0.01,subspace_reject_zero,0.8294845606452222,0.18730296530698565,orthogonal guess (Stage 1 informed)
+6,0.01,subspace_accept_zero,0.9479823550231111,1.0,submit 0...0 twice
+6,0.01,coset,0.9479823550231111,0.11849779437788889,any guess (orthogonal gives no gain)
+6,0.01,coset_reject_zero,0.933170130725875,0.11664626634073437,any nonzero guess
+8,0.01,subspace_reject_zero,0.8693335539069882,0.10267719140633719,orthogonal guess (Stage 1 informed)
+8,0.01,subspace_accept_zero,0.9272891241674541,1.0,submit 0...0 twice
+8,0.01,coset,0.9272891241674541,0.05795557026046588,any guess (orthogonal gives no gain)
+8,0.01,coset_reject_zero,0.923666901026175,0.05772918131413594,any nonzero guess
+10,0.01,subspace_reject_zero,0.8789271007658466,0.05332043077053081,orthogonal guess (Stage 1 informed)
+10,0.01,subspace_accept_zero,0.9072795878873254,1.0,submit 0...0 twice
+10,0.01,coset,0.9072795878873254,0.02835248712147892,any guess (orthogonal gives no gain)
+10,0.01,coset_reject_zero,0.9063935726647793,0.028324799145774352,any nonzero guess
+12,0.01,subspace_reject_zero,0.8742557218171715,0.026906746690025306,orthogonal guess (Stage 1 informed)
+12,0.01,subspace_accept_zero,0.8881327967666504,1.0,submit 0...0 twice
+12,0.01,coset,0.8881327967666504,0.013877074949478912,any guess (orthogonal gives no gain)
+12,0.01,coset_reject_zero,0.8879159674705648,0.013873686991727575,any nonzero guess
+14,0.01,subspace_reject_zero,0.8629682614082188,0.01338016960064019,orthogonal guess (Stage 1 informed)
+14,0.01,subspace_accept_zero,0.8697632870885985,1.0,submit 0...0 twice
+14,0.01,coset,0.8697632870885985,0.006795025680379676,any guess (orthogonal gives no gain)
+14,0.01,coset_reject_zero,0.8697102009504706,0.006794610944925551,any nonzero guess
+16,0.01,subspace_reject_zero,0.8487074917478338,0.006604828345460299,orthogonal guess (Stage 1 informed)
+16,0.01,subspace_accept_zero,0.8520357564213547,1.0,submit 0...0 twice
+16,0.01,coset,0.8520357564213547,0.0033282646735209166,any guess (orthogonal gives no gain)
+16,0.01,coset_reject_zero,0.8520227553874737,0.0033282138882323193,any nonzero guess
+18,0.01,subspace_reject_zero,0.83320580697075,0.003248378110810578,orthogonal guess (Stage 1 informed)
+18,0.01,subspace_accept_zero,0.8348363467104187,1.0,submit 0...0 twice
+18,0.01,coset,0.8348363467104187,0.0016305397396687866,any guess (orthogonal gives no gain)
+18,0.01,coset_reject_zero,0.8348331620624897,0.0016305335196533002,any nonzero guess
+20,0.01,subspace_reject_zero,0.8172856786336264,0.0015947052840184857,orthogonal guess (Stage 1 informed)
+20,0.01,subspace_accept_zero,0.8180845893654286,1.0,submit 0...0 twice
+20,0.01,coset,0.8180845893654286,0.0007989107318021764,any guess (orthogonal gives no gain)
+20,0.01,coset_reject_zero,0.8180838091791671,0.0007989099699015304,any nonzero guess
+22,0.01,subspace_reject_zero,0.8013359338727071,0.0007821728891421893,orthogonal guess (Stage 1 informed)
+22,0.01,subspace_accept_zero,0.8017274023308765,1.0,submit 0...0 twice
+22,0.01,coset,0.8017274023308765,0.0003914684581693733,any guess (orthogonal gives no gain)
+22,0.01,coset_reject_zero,0.8017272111841683,0.0003914683648360197,any nonzero guess
+24,0.01,subspace_reject_zero,0.7855386239846073,0.00038347018345441226,orthogonal guess (Stage 1 informed)
+24,0.01,subspace_accept_zero,0.785730452708413,1.0,submit 0...0 twice
+24,0.01,coset,0.785730452708413,0.0001918287238057649,any guess (orthogonal gives no gain)
+24,0.01,coset_reject_zero,0.7857304058752285,0.00019182871237188195,any nonzero guess
+26,0.01,subspace_reject_zero,0.7699772104503495,0.00018795977588768566,orthogonal guess (Stage 1 informed)
+26,0.01,subspace_accept_zero,0.7700712132840023,1.0,submit 0...0 twice
+26,0.01,coset,0.7700712132840023,9.400283365283231e-05,any guess (orthogonal gives no gain)
+26,0.01,coset_reject_zero,0.770071201809047,9.400283225208093e-05,any nonzero guess
+28,0.01,subspace_reject_zero,0.7546881917132717,9.21194012236441e-05,orthogonal guess (Stage 1 informed)
+28,0.01,subspace_accept_zero,0.7547342570365771,1.0,submit 0...0 twice
+28,0.01,coset,0.7547342570365771,4.606532330545515e-05,any guess (orthogonal gives no gain)
+28,0.01,coset_reject_zero,0.754734254224973,4.606532313384845e-05,any nonzero guess
+30,0.01,subspace_reject_zero,0.7396857427537061,4.5145457196899035e-05,orthogonal guess (Stage 1 informed)
+30,0.01,subspace_accept_zero,0.7397083168600557,1.0,submit 0...0 twice
+30,0.01,coset,0.7397083168600557,2.2574106349489004e-05,any guess (orthogonal gives no gain)
+30,0.01,coset_reject_zero,0.7397083161711486,2.257410632846523e-05,any nonzero guess
+32,0.01,subspace_reject_zero,0.7249734699748102,2.2124096926731656e-05,orthogonal guess (Stage 1 informed)
+32,0.01,subspace_accept_zero,0.724984532360863,1.0,submit 0...0 twice
+32,0.01,coset,0.724984532360863,1.1062386052869614e-05,any guess (orthogonal gives no gain)
+32,0.01,coset_reject_zero,0.7249845321920644,1.1062386050293951e-05,any nonzero guess
+34,0.01,subspace_reject_zero,0.7105500144513148,1.0842050071222514e-05,orthogonal guess (Stage 1 informed)
+34,0.01,subspace_accept_zero,0.7105554355590691,1.0,submit 0...0 twice
+34,0.01,coset,0.7105554355590691,5.4211077542043234e-06,any guess (orthogonal gives no gain)
+34,0.01,coset_reject_zero,0.7105554355177093,5.421107753888773e-06,any nonzero guess
+36,0.01,subspace_reject_zero,0.6964117195268062,5.313179496362245e-06,orthogonal guess (Stage 1 informed)
+36,0.01,subspace_accept_zero,0.6964143761368227,1.0,submit 0...0 twice
+36,0.01,coset,0.6964143761368227,2.6566100163910777e-06,any guess (orthogonal gives no gain)
+36,0.01,coset_reject_zero,0.6964143761266886,2.656610016352419e-06,any nonzero guess
+38,0.01,subspace_reject_zero,0.6825538986175629,2.6037315244838097e-06,orthogonal guess (Stage 1 informed)
+38,0.01,subspace_accept_zero,0.6825552004882913,1.0,submit 0...0 twice
+38,0.01,coset,0.6825552004882913,1.3018707284704043e-06,any guess (orthogonal gives no gain)
+38,0.01,coset_reject_zero,0.6825552004858082,1.3018707284656681e-06,any nonzero guess
+40,0.01,subspace_reject_zero,0.6689714362810254,1.2759605375315952e-06,orthogonal guess (Stage 1 informed)
+40,0.01,subspace_accept_zero,0.668972074262511,1.0,submit 0...0 twice
+40,0.01,coset,0.668972074262511,6.379814856171713e-07,any guess (orthogonal gives no gain)
+40,0.01,coset_reject_zero,0.6689720742619026,6.379814856165911e-07,any nonzero guess
+42,0.01,subspace_reject_zero,0.6556590721257862,6.252849192461736e-07,orthogonal guess (Stage 1 informed)
+42,0.01,subspace_accept_zero,0.655659384768544,1.0,submit 0...0 twice
+42,0.01,coset,0.655659384768544,3.1264275778224183e-07,any guess (orthogonal gives no gain)
+42,0.01,coset_reject_zero,0.6556593847683949,3.1264275778217073e-07,any nonzero guess
+44,0.01,subspace_reject_zero,0.6426115340821665,3.0642098468385256e-07,orthogonal guess (Stage 1 informed)
+44,0.01,subspace_accept_zero,0.6426116872927319,1.0,submit 0...0 twice
+44,0.01,coset,0.6426116872927319,1.5321056539839074e-07,any guess (orthogonal gives no gain)
+44,0.01,coset_reject_zero,0.6426116872926954,1.5321056539838203e-07,any nonzero guess
+46,0.01,subspace_reject_zero,0.629823600250856,1.501616299557805e-07,orthogonal guess (Stage 1 informed)
+46,0.01,subspace_accept_zero,0.6298236753316889,1.0,submit 0...0 twice
+46,0.01,coset,0.6298236753316889,7.508083287855255e-08,any guess (orthogonal gives no gain)
+46,0.01,coset_reject_zero,0.6298236753316799,7.508083287855148e-08,any nonzero guess
+48,0.01,subspace_reject_zero,0.6172901269602109,7.358671309552868e-08,orthogonal guess (Stage 1 informed)
+48,0.01,subspace_accept_zero,0.6172901637535718,1.0,submit 0...0 twice
+48,0.01,coset,0.6172901637535718,3.679336093387436e-08,any guess (orthogonal gives no gain)
+48,0.01,coset_reject_zero,0.6172901637535696,3.6793360933874226e-08,any nonzero guess
+50,0.01,subspace_reject_zero,0.6050060608786862,3.606117027092586e-08,orthogonal guess (Stage 1 informed)
+50,0.01,subspace_accept_zero,0.6050060789092725,1.0,submit 0...0 twice
+50,0.01,coset,0.6050060789092725,1.803058621016957e-08,any guess (orthogonal gives no gain)
+50,0.01,coset_reject_zero,0.6050060789092719,1.8030586210169552e-08,any nonzero guess
+52,0.01,subspace_reject_zero,0.5929664436308832,1.767177685484275e-08,orthogonal guess (Stage 1 informed)
+52,0.01,subspace_accept_zero,0.5929664524667719,1.0,submit 0...0 twice
+52,0.01,coset,0.5929664524667719,8.835888690751373e-09,any guess (orthogonal gives no gain)
+52,0.01,coset_reject_zero,0.5929664524667718,8.835888690751371e-09,any nonzero guess
+54,0.01,subspace_reject_zero,0.5811664129086357,8.660054334679374e-09,orthogonal guess (Stage 1 informed)
+54,0.01,subspace_accept_zero,0.5811664172386629,1.0,submit 0...0 twice
+54,0.01,coset,0.5811664172386629,4.33002723186212e-09,any guess (orthogonal gives no gain)
+54,0.01,coset_reject_zero,0.5811664172386629,4.33002723186212e-09,any nonzero guess
+56,0.01,subspace_reject_zero,0.5696012019585898,4.24385964748755e-09,orthogonal guess (Stage 1 informed)
+56,0.01,subspace_accept_zero,0.5696012040805196,1.0,submit 0...0 twice
+56,0.01,coset,0.5696012040805196,2.1219298395533846e-09,any guess (orthogonal gives no gain)
+56,0.01,coset_reject_zero,0.5696012040805196,2.1219298395533846e-09,any nonzero guess
+58,0.01,subspace_reject_zero,0.5582661383308053,2.079703425209796e-09,orthogonal guess (Stage 1 informed)
+58,0.01,subspace_accept_zero,0.558266139370657,1.0,submit 0...0 twice
+58,0.01,coset,0.558266139370657,1.0398517164786478e-09,any guess (orthogonal gives no gain)
+58,0.01,coset_reject_zero,0.558266139370657,1.0398517164786478e-09,any nonzero guess
+60,0.01,subspace_reject_zero,0.547156642302925,1.0191586647058756e-09,orthogonal guess (Stage 1 informed)
+60,0.01,subspace_accept_zero,0.5471566428125044,1.0,submit 0...0 twice
+60,0.01,coset,0.5471566428125044,5.095793333021034e-10,any guess (orthogonal gives no gain)
+60,0.01,coset_reject_zero,0.5471566428125044,5.095793333021034e-10,any nonzero guess
+62,0.01,subspace_reject_zero,0.5362682251734076,4.994387039204018e-10,orthogonal guess (Stage 1 informed)
+62,0.01,subspace_accept_zero,0.5362682254231269,1.0,submit 0...0 twice
+62,0.01,coset,0.5362682254231269,2.497193521927702e-10,any guess (orthogonal gives no gain)
+62,0.01,coset_reject_zero,0.5362682254231269,2.497193521927702e-10,any nonzero guess
+64,0.01,subspace_reject_zero,0.5255964875136426,2.4474993692304363e-10,orthogonal guess (Stage 1 informed)
+64,0.01,subspace_accept_zero,0.5255964876360176,1.0,submit 0...0 twice
+64,0.01,coset,0.5255964876360176,1.2237496851850711e-10,any guess (orthogonal gives no gain)
+64,0.01,coset_reject_zero,0.5255964876360176,1.2237496851850711e-10,any nonzero guess
+2,0.02,subspace_reject_zero,0.48679999999999995,0.48679999999999995,orthogonal guess (Stage 1 informed)
+2,0.02,subspace_accept_zero,0.9735999999999999,1.0,submit 0...0 twice
+2,0.02,coset,0.9735999999999999,0.48679999999999995,any guess (orthogonal gives no gain)
+2,0.02,coset_reject_zero,0.7302,0.3651,any nonzero guess
+4,0.02,subspace_reject_zero,0.7034208959999999,0.30146609828571425,orthogonal guess (Stage 1 informed)
+4,0.02,subspace_accept_zero,0.937894528,1.0,submit 0...0 twice
+4,0.02,coset,0.937894528,0.234473632,any guess (orthogonal gives no gain)
+4,0.02,coset_reject_zero,0.87927612,0.21981903,any nonzero guess
+6,0.02,subspace_reject_zero,0.786210740672,0.17753145757109678,orthogonal guess (Stage 1 informed)
+6,0.02,subspace_accept_zero,0.898526560768,1.0,submit 0...0 twice
+6,0.02,coset,0.898526560768,0.112315820096,any guess (orthogonal gives no gain)
+6,0.02,coset_reject_zero,0.884487083256,0.110560885407,any nonzero guess
+8,0.02,subspace_reject_zero,0.805820314042752,0.09517562764284473,orthogonal guess (Stage 1 informed)
+8,0.02,subspace_accept_zero,0.8595416683122687,1.0,submit 0...0 twice
+8,0.02,coset,0.8595416683122687,0.0537213542695168,any guess (orthogonal gives no gain)
+8,0.02,coset_reject_zero,0.856184083670424,0.0535115052294015,any nonzero guess
+10,0.02,subspace_reject_zero,0.7969093034398166,0.04834479140241549,orthogonal guess (Stage 1 informed)
+10,0.02,subspace_accept_zero,0.8226160551636816,1.0,submit 0...0 twice
+10,0.02,coset,0.8226160551636816,0.02570675172386505,any guess (orthogonal gives no gain)
+10,0.02,coset_reject_zero,0.8218127191723108,0.025681647474134713,any nonzero guess
+12,0.02,subspace_reject_zero,0.7757158245429598,0.023874009255596716,orthogonal guess (Stage 1 informed)
+12,0.02,subspace_accept_zero,0.7880287741388798,1.0,submit 0...0 twice
+12,0.02,coset,0.7880287741388798,0.012312949595919997,any guess (orthogonal gives no gain)
+12,0.02,coset_reject_zero,0.7878363843014435,0.012309943504710055,any nonzero guess
+14,0.02,subspace_reject_zero,0.7496489462582366,0.011623173748601643,orthogonal guess (Stage 1 informed)
+14,0.02,subspace_accept_zero,0.7555516938665692,1.0,submit 0...0 twice
+14,0.02,coset,0.7555516938665692,0.005902747608332572,any guess (orthogonal gives no gain)
+14,0.02,coset_reject_zero,0.7555055786508791,0.005902387333209993,any nonzero guess
+16,0.02,subspace_reject_zero,0.7220409046734878,0.005619081108790533,orthogonal guess (Stage 1 informed)
+16,0.02,subspace_accept_zero,0.7248724376329917,1.0,submit 0...0 twice
+16,0.02,coset,0.7248724376329917,0.002831532959503874,any guess (orthogonal gives no gain)
+16,0.02,coset_reject_zero,0.7248613769573686,0.002831489753739721,any nonzero guess
+18,0.02,subspace_reject_zero,0.694370762072015,0.0027071088144501806,orthogonal guess (Stage 1 informed)
+18,0.02,subspace_accept_zero,0.6957296089645238,1.0,submit 0...0 twice
+18,0.02,coset,0.6957296089645238,0.0013588468925088356,any guess (orthogonal gives no gain)
+18,0.02,coset_reject_zero,0.6957269549666869,0.0013588417089193104,any nonzero guess
+20,0.02,subspace_reject_zero,0.6672799790663038,0.001302010956946918,orthogonal guess (Stage 1 informed)
+20,0.02,subspace_accept_zero,0.667932256660699,1.0,submit 0...0 twice
+20,0.02,coset,0.667932256660699,0.0006522775943952139,any guess (orthogonal gives no gain)
+20,0.02,coset_reject_zero,0.6679316196708607,0.0006522769723348249,any nonzero guess
+22,0.02,subspace_reject_zero,0.6410326630460682,0.0006257030901710472,orthogonal guess (Stage 1 informed)
+22,0.02,subspace_accept_zero,0.6413458201848303,1.0,submit 0...0 twice
+22,0.02,coset,0.6413458201848303,0.0003131571387621242,any guess (orthogonal gives no gain)
+22,0.02,coset_reject_zero,0.6413456672760711,0.0003131570640996441,any nonzero guess
+24,0.02,subspace_reject_zero,0.6157237573502686,0.0003005730017331066,orthogonal guess (Stage 1 informed)
+24,0.02,subspace_accept_zero,0.6158741172421734,1.0,submit 0...0 twice
+24,0.02,coset,0.6158741172421734,0.0001503598919048275,any guess (orthogonal gives no gain)
+24,0.02,coset_reject_zero,0.6158740805332155,0.00015035988294267956,any nonzero guess
+26,0.02,subspace_reject_zero,0.5913731096687723,0.00014436058061294242,orthogonal guess (Stage 1 informed)
+26,0.02,subspace_accept_zero,0.5914453075822955,1.0,submit 0...0 twice
+26,0.02,coset,0.5914453075822955,7.219791352322943e-05,any guess (orthogonal gives no gain)
+26,0.02,coset_reject_zero,0.5914452987690737,7.219791244739669e-05,any nonzero guess
+28,0.02,subspace_reject_zero,0.5679678748583865,6.932778480002829e-05,orthogonal guess (Stage 1 informed)
+28,0.02,subspace_accept_zero,0.5680025429823479,1.0,submit 0...0 twice
+28,0.02,coset,0.5680025429823479,3.466812396132494e-05,any guess (orthogonal gives no gain)
+28,0.02,coset_reject_zero,0.5680025408663735,3.4668123832176115e-05,any nonzero guess
+30,0.02,subspace_reject_zero,0.5454815423933209,3.329253519493058e-05,orthogonal guess (Stage 1 informed)
+30,0.02,subspace_accept_zero,0.5454981896769414,1.0,submit 0...0 twice
+30,0.02,coset,0.5454981896769414,1.6647283620512128e-05,any guess (orthogonal gives no gain)
+30,0.02,coset_reject_zero,0.5454981891689067,1.664728360500814e-05,any nonzero guess
+32,0.02,subspace_reject_zero,0.5238824112575856,1.5987378469553428e-05,orthogonal guess (Stage 1 informed)
+32,0.02,subspace_accept_zero,0.5238904051907702,1.0,submit 0...0 twice
+32,0.02,coset,0.5238904051907702,7.993933184673618e-06,any guess (orthogonal gives no gain)
+32,0.02,coset_reject_zero,0.5238904050687925,7.993933182812385e-06,any nonzero guess
+34,0.02,subspace_reject_zero,0.5031373200473525,7.677207664074812e-06,orthogonal guess (Stage 1 informed)
+34,0.02,subspace_accept_zero,0.5031411587097572,1.0,submit 0...0 twice
+34,0.02,coset,0.5031411587097572,3.83866240470701e-06,any guess (orthogonal gives no gain)
+34,0.02,coset_reject_zero,0.5031411586804705,3.83866240448357e-06,any nonzero guess
+36,0.02,subspace_reject_zero,0.4832132562643439,3.6866105115213e-06,orthogonal guess (Stage 1 informed)
+36,0.02,subspace_accept_zero,0.483215099583663,1.0,submit 0...0 twice
+36,0.02,coset,0.483215099583663,1.8433193190905113e-06,any guess (orthogonal gives no gain)
+36,0.02,coset_reject_zero,0.4832150995766313,1.8433193190636874e-06,any nonzero guess
+38,0.02,subspace_reject_zero,0.4640780253568519,1.7703137977662709e-06,orthogonal guess (Stage 1 informed)
+38,0.02,subspace_accept_zero,0.46407891051712735,1.0,submit 0...0 twice
+38,0.02,coset,0.46407891051712735,8.851602754919574e-07,any guess (orthogonal gives no gain)
+38,0.02,coset_reject_zero,0.46407891051543904,8.851602754887372e-07,any nonzero guess
+40,0.02,subspace_reject_zero,0.4457005075182027,8.501054429357274e-07,orthogonal guess (Stage 1 informed)
+40,0.02,subspace_accept_zero,0.44570093257173493,1.0,submit 0...0 twice
+40,0.02,coset,0.44570093257173493,4.2505353219197744e-07,any guess (orthogonal gives no gain)
+40,0.02,coset_reject_zero,0.4457009325713296,4.2505353219159087e-07,any nonzero guess
+42,0.02,subspace_reject_zero,0.42805073657046305,4.082207989312753e-07,orthogonal guess (Stage 1 informed)
+42,0.02,subspace_accept_zero,0.42805094068105715,1.0,submit 0...0 twice
+42,0.02,coset,0.42805094068105715,2.0411059412052972e-07,any guess (orthogonal gives no gain)
+42,0.02,coset_reject_zero,0.42805094068095983,2.0411059412048332e-07,any nonzero guess
+44,0.02,subspace_reject_zero,0.41109990389431755,1.960276631739184e-07,orthogonal guess (Stage 1 informed)
+44,0.02,subspace_accept_zero,0.4111000019081959,1.0,submit 0...0 twice
+44,0.02,coset,0.4111000019081959,9.80138783236017e-08,any guess (orthogonal gives no gain)
+44,0.02,coset_reject_zero,0.41110000190817253,9.801387832359613e-08,any nonzero guess
+46,0.02,subspace_reject_zero,0.39482033206473244,9.41324913498145e-08,orthogonal guess (Stage 1 informed)
+46,0.02,subspace_accept_zero,0.39482037913098933,1.0,submit 0...0 twice
+46,0.02,coset,0.39482037913098933,4.706625689637534e-08,any guess (orthogonal gives no gain)
+46,0.02,coset_reject_zero,0.3948203791309837,4.706625689637467e-08,any nonzero guess
+48,0.02,subspace_reject_zero,0.3791854372334491,4.520242388632757e-08,orthogonal guess (Stage 1 informed)
+48,0.02,subspace_accept_zero,0.37918545983466373,1.0,submit 0...0 twice
+48,0.02,coset,0.37918545983466373,2.260121463743828e-08,any guess (orthogonal gives no gain)
+48,0.02,coset_reject_zero,0.3791854598346624,2.2601214637438202e-08,any nonzero guess
+50,0.02,subspace_reject_zero,0.36416968818323364,2.1706204255231132e-08,orthogonal guess (Stage 1 informed)
+50,0.02,subspace_accept_zero,0.3641696990363364,1.0,submit 0...0 twice
+50,0.02,coset,0.3641696990363364,1.0853102774510872e-08,any guess (orthogonal gives no gain)
+50,0.02,coset_reject_zero,0.36416969903633606,1.0853102774510862e-08,any nonzero guess
+52,0.02,subspace_reject_zero,0.34974856523350845,1.0423319340403344e-08,orthogonal guess (Stage 1 informed)
+52,0.02,subspace_accept_zero,0.34974857044516827,1.0,submit 0...0 twice
+52,0.02,coset,0.34974857044516827,5.211659825521235e-09,any guess (orthogonal gives no gain)
+52,0.02,coset_reject_zero,0.3497485704451682,5.211659825521234e-09,any nonzero guess
+54,0.02,subspace_reject_zero,0.335898520195045,5.005277956909032e-09,orthogonal guess (Stage 1 informed)
+54,0.02,subspace_accept_zero,0.33589852269768405,1.0,submit 0...0 twice
+54,0.02,coset,0.33589852269768405,2.502639015746743e-09,any guess (orthogonal gives no gain)
+54,0.02,coset_reject_zero,0.33589852269768405,2.502639015746743e-09,any nonzero guess
+56,0.02,subspace_reject_zero,0.3225969377686085,2.4035344762119743e-09,orthogonal guess (Stage 1 informed)
+56,0.02,subspace_accept_zero,0.3225969389703757,1.0,submit 0...0 twice
+56,0.02,coset,0.3225969389703757,1.2017672470598509e-09,any guess (orthogonal gives no gain)
+56,0.02,coset_reject_zero,0.3225969389703757,1.2017672470598509e-09,any nonzero guess
+58,0.02,subspace_reject_zero,0.30982209847202513,1.1541772555371243e-09,orthogonal guess (Stage 1 informed)
+58,0.02,subspace_accept_zero,0.3098220990491138,1.0,submit 0...0 twice
+58,0.02,coset,0.3098220990491138,5.770886299183849e-10,any guess (orthogonal gives no gain)
+58,0.02,coset_reject_zero,0.3098220990491138,5.770886299183849e-10,any nonzero guess
+60,0.02,subspace_reject_zero,0.2975531430692071,5.542359180601112e-10,orthogonal guess (Stage 1 informed)
+60,0.02,subspace_accept_zero,0.29755314334632504,1.0,submit 0...0 twice
+60,0.02,coset,0.29755314334632504,2.77117959546228e-10,any guess (orthogonal gives no gain)
+60,0.02,coset_reject_zero,0.29755314334632504,2.77117959546228e-10,any nonzero guess
+62,0.02,subspace_reject_zero,0.2857700384410296,2.6614408782493095e-10,orthogonal guess (Stage 1 informed)
+62,0.02,subspace_accept_zero,0.28577003857410166,1.0,submit 0...0 twice
+62,0.02,coset,0.28577003857410166,1.3307204403639848e-10,any guess (orthogonal gives no gain)
+62,0.02,coset_reject_zero,0.28577003857410166,1.3307204403639848e-10,any nonzero guess
+64,0.02,subspace_reject_zero,0.2744535448321767,1.278023909629674e-10,orthogonal guess (Stage 1 informed)
+64,0.02,subspace_accept_zero,0.27445354489607793,1.0,submit 0...0 twice
+64,0.02,coset,0.27445354489607793,6.390119551124003e-11,any guess (orthogonal gives no gain)
+64,0.02,coset_reject_zero,0.27445354489607793,6.390119551124003e-11,any nonzero guess
+2,0.05,subspace_reject_zero,0.46749999999999997,0.46749999999999997,orthogonal guess (Stage 1 informed)
+2,0.05,subspace_accept_zero,0.9349999999999999,1.0,submit 0...0 twice
+2,0.05,coset,0.9349999999999999,0.46749999999999997,any guess (orthogonal gives no gain)
+2,0.05,coset_reject_zero,0.7012499999999999,0.35062499999999996,any nonzero guess
+4,0.05,subspace_reject_zero,0.6387037499999999,0.2737301785714285,orthogonal guess (Stage 1 informed)
+4,0.05,subspace_accept_zero,0.851605,1.0,submit 0...0 twice
+4,0.05,coset,0.851605,0.21290125,any guess (orthogonal gives no gain)
+4,0.05,coset_reject_zero,0.7983796875,0.199594921875,any nonzero guess
+6,0.05,subspace_reject_zero,0.6689603593749999,0.15105556502016124,orthogonal guess (Stage 1 informed)
+6,0.05,subspace_accept_zero,0.7645261249999998,1.0,submit 0...0 twice
+6,0.05,coset,0.7645261249999998,0.09556576562499998,any guess (orthogonal gives no gain)
+6,0.05,coset_reject_zero,0.7525804042968748,0.09407255053710935,any nonzero guess
+8,0.05,subspace_reject_zero,0.6405180276079961,0.07565173554425152,orthogonal guess (Stage 1 informed)
+8,0.05,subspace_accept_zero,0.6832192294485292,1.0,submit 0...0 twice
+8,0.05,coset,0.6832192294485292,0.042701201840533075,any guess (orthogonal gives no gain)
+8,0.05,coset_reject_zero,0.6805504043334959,0.04253440027084349,any nonzero guess
+10,0.05,subspace_reject_zero,0.5918059126178709,0.035902119943549894,orthogonal guess (Stage 1 informed)
+10,0.05,subspace_accept_zero,0.6108964259281248,1.0,submit 0...0 twice
+10,0.05,coset,0.6108964259281248,0.0190905133102539,any guess (orthogonal gives no gain)
+10,0.05,coset_reject_zero,0.6102998473871794,0.019071870230849355,any nonzero guess
+12,0.05,subspace_reject_zero,0.5388778541960939,0.016584907090549054,orthogonal guess (Stage 1 informed)
+12,0.05,subspace_accept_zero,0.5474314709293653,1.0,submit 0...0 twice
+12,0.05,coset,0.5474314709293653,0.008553616733271333,any guess (orthogonal gives no gain)
+12,0.05,coset_reject_zero,0.5472978206679079,0.00855152844793606,any nonzero guess
+14,0.05,subspace_reject_zero,0.48780550269513373,0.007563337668450981,orthogonal guess (Stage 1 informed)
+14,0.05,subspace_accept_zero,0.49164649090533163,1.0,submit 0...0 twice
+14,0.05,coset,0.49164649090533163,0.0038409882101979034,any guess (orthogonal gives no gain)
+14,0.05,coset_reject_zero,0.49161648318493945,0.0038407537748823394,any nonzero guess
+16,0.05,subspace_reject_zero,0.4405774095571991,0.0034286702913628275,orthogonal guess (Stage 1 informed)
+16,0.05,subspace_accept_zero,0.44230516410448223,1.0,submit 0...0 twice
+16,0.05,coset,0.44230516410448223,0.0017277545472831337,any guess (orthogonal gives no gain)
+16,0.05,coset_reject_zero,0.4422984150632819,0.0017277281838409448,any nonzero guess
+18,0.05,subspace_reject_zero,0.39761123510165597,0.0015501471808176193,orthogonal guess (Stage 1 informed)
+18,0.05,subspace_accept_zero,0.3983893392799371,1.0,submit 0...0 twice
+18,0.05,coset,0.3983893392799371,0.0007781041782811271,any guess (orthogonal gives no gain)
+18,0.05,coset_reject_zero,0.39838781954521385,0.0007781012100492458,any nonzero guess
+20,0.05,subspace_reject_zero,0.3587610946940862,0.0007000223157775229,orthogonal guess (Stage 1 informed)
+20,0.05,subspace_accept_zero,0.35911178980131403,1.0,submit 0...0 twice
+20,0.05,coset,0.35911178980131403,0.00035069510722784573,any guess (orthogonal gives no gain)
+20,0.05,coset_reject_zero,0.3591114473256234,0.0003506947727789291,any nonzero guess
+22,0.05,subspace_reject_zero,0.32370555308927884,0.00031596450001633347,orthogonal guess (Stage 1 informed)
+22,0.05,subspace_accept_zero,0.3238636896564939,1.0,submit 0...0 twice
+22,0.05,coset,0.3238636896564939,0.00015813656721508492,any guess (orthogonal gives no gain)
+22,0.05,coset_reject_zero,0.32386361244137324,0.00015813652951238928,any nonzero guess
+24,0.05,subspace_reject_zero,0.29209050781709733,0.00014258751536590204,orthogonal guess (Stage 1 informed)
+24,0.05,subspace_accept_zero,0.29216183639043486,1.0,submit 0...0 twice
+24,0.05,coset,0.29216183639043486,7.132857333750851e-05,any guess (orthogonal gives no gain)
+24,0.05,coset_reject_zero,0.2921618189762324,7.132856908599424e-05,any nonzero guess
+26,0.05,subspace_reject_zero,0.26357780687154647,6.434219719252093e-05,orthogonal guess (Stage 1 informed)
+26,0.05,subspace_accept_zero,0.26360998582489426,1.0,submit 0...0 twice
+26,0.05,coset,0.26360998582489426,3.217895334776541e-05,any guess (orthogonal gives no gain)
+26,0.05,coset_reject_zero,0.26360998189679935,3.217895286826164e-05,any nonzero guess
+28,0.05,subspace_reject_zero,0.23785888313109252,2.903373622425217e-05,orthogonal guess (Stage 1 informed)
+28,0.05,subspace_accept_zero,0.23787340177133734,1.0,submit 0...0 twice
+28,0.05,coset,0.23787340177133734,1.4518640244832601e-05,any guess (orthogonal gives no gain)
+28,0.05,coset_reject_zero,0.23787340088518985,1.4518640190746451e-05,any nonzero guess
+30,0.05,subspace_reject_zero,0.21465617954776303,1.3101173654837021e-05,orthogonal guess (Stage 1 informed)
+30,0.05,subspace_accept_zero,0.21466273053441265,1.0,submit 0...0 twice
+30,0.05,coset,0.21466273053441265,6.550986649609761e-06,any guess (orthogonal gives no gain)
+30,0.05,coset_reject_zero,0.2146627303344924,6.550986643508679e-06,any nonzero guess
+32,0.05,subspace_reject_zero,0.19372083126675108,5.91180039708425e-06,orthogonal guess (Stage 1 informed)
+32,0.05,subspace_accept_zero,0.19372378725715722,1.0,submit 0...0 twice
+32,0.05,coset,0.19372378725715722,2.9559904061455875e-06,any guess (orthogonal gives no gain)
+32,0.05,coset_reject_zero,0.19372378721205238,2.9559904054573423e-06,any nonzero guess
+34,0.05,subspace_reject_zero,0.1748295764103469,2.667667275800864e-06,orthogonal guess (Stage 1 informed)
+34,0.05,subspace_accept_zero,0.17483091026433759,1.0,submit 0...0 twice
+34,0.05,coset,0.17483091026433759,1.3338539906641967e-06,any guess (orthogonal gives no gain)
+34,0.05,coset_reject_zero,0.1748309102541611,1.3338539905865561e-06,any nonzero guess
+36,0.05,subspace_reject_zero,0.1577818257011022,1.20377520611416e-06,orthogonal guess (Stage 1 informed)
+36,0.05,subspace_accept_zero,0.1577824275932973,1.0,submit 0...0 twice
+36,0.05,coset,0.1577824275932973,6.018921951038258e-07,any guess (orthogonal gives no gain)
+36,0.05,coset_reject_zero,0.15778242759100128,6.018921950950671e-07,any nonzero guess
+38,0.05,subspace_reject_zero,0.14239710549212248,5.432008128823626e-07,orthogonal guess (Stage 1 informed)
+38,0.05,subspace_accept_zero,0.14239737709356498,1.0,submit 0...0 twice
+38,0.05,coset,0.14239737709356498,2.7160144251549717e-07,any guess (orthogonal gives no gain)
+38,0.05,coset_reject_zero,0.14239737709304695,2.716014425145091e-07,any nonzero guess
+40,0.05,subspace_reject_zero,0.12851286512034815,2.451186038230193e-07,orthogonal guess (Stage 1 informed)
+40,0.05,subspace_accept_zero,0.12851298767988384,1.0,submit 0...0 twice
+40,0.05,coset,0.12851298767988384,1.2255953567493805e-07,any guess (orthogonal gives no gain)
+40,0.05,coset_reject_zero,0.12851298767976696,1.2255953567482658e-07,any nonzero guess
+42,0.05,subspace_reject_zero,0.11598258752749614,1.1060956213258882e-07,orthogonal guess (Stage 1 informed)
+42,0.05,subspace_accept_zero,0.11598264283232995,1.0,submit 0...0 twice
+42,0.05,coset,0.11598264283232995,5.530483380905626e-08,any guess (orthogonal gives no gain)
+42,0.05,coset_reject_zero,0.11598264283230358,5.5304833809043686e-08,any nonzero guess
+44,0.05,subspace_reject_zero,0.10467414322930123,4.991250909474021e-08,orthogonal guess (Stage 1 informed)
+44,0.05,subspace_accept_zero,0.10467416818556767,1.0,submit 0...0 twice
+44,0.05,coset,0.10467416818556767,2.4956266447441022e-08,any guess (orthogonal gives no gain)
+44,0.05,coset_reject_zero,0.10467416818556172,2.4956266447439603e-08,any nonzero guess
+46,0.05,subspace_reject_zero,0.09446834082401692,2.252300490439315e-08,orthogonal guess (Stage 1 informed)
+46,0.05,subspace_accept_zero,0.09446835208552205,1.0,submit 0...0 twice
+46,0.05,coset,0.09446835208552205,1.1261505137148148e-08,any guess (orthogonal gives no gain)
+46,0.05,coset_reject_zero,0.09446835208552071,1.1261505137147988e-08,any nonzero guess
+48,0.05,subspace_reject_zero,0.08525763977544971,1.0163502060615896e-08,orthogonal guess (Stage 1 informed)
+48,0.05,subspace_accept_zero,0.08525764485720135,1.0,submit 0...0 twice
+48,0.05,coset,0.08525764485720135,5.0817516360998955e-09,any guess (orthogonal gives no gain)
+48,0.05,coset_reject_zero,0.08525764485720104,5.081751636099877e-09,any nonzero guess
+50,0.05,subspace_reject_zero,0.07694500049275599,4.586279284931208e-09,orthogonal guess (Stage 1 informed)
+50,0.05,subspace_accept_zero,0.07694500278589576,1.0,submit 0...0 twice
+50,0.05,coset,0.07694500278589576,2.2931397791473795e-09,any guess (orthogonal gives no gain)
+50,0.05,coset_reject_zero,0.0769450027858957,2.2931397791473774e-09,any nonzero guess
+52,0.05,subspace_reject_zero,0.06944285301883647,2.069558262349884e-09,orthogonal guess (Stage 1 informed)
+52,0.05,subspace_accept_zero,0.06944285405361564,1.0,submit 0...0 twice
+52,0.05,coset,0.06944285405361564,1.0347791620137638e-09,any guess (orthogonal gives no gain)
+52,0.05,coset_reject_zero,0.06944285405361562,1.0347791620137635e-09,any nonzero guess
+54,0.05,subspace_reject_zero,0.06267216978567082,9.338880973864612e-10,orthogonal guess (Stage 1 informed)
+54,0.05,subspace_accept_zero,0.06267217025261487,1.0,submit 0...0 twice
+54,0.05,coset,0.06267217025261487,4.669440556512391e-10,any guess (orthogonal gives no gain)
+54,0.05,coset_reject_zero,0.06267217025261487,4.669440556512391e-10,any nonzero guess
+56,0.05,subspace_reject_zero,0.05656163065412625,4.2141698631210443e-10,orthogonal guess (Stage 1 informed)
+56,0.05,subspace_accept_zero,0.05656163086483474,1.0,submit 0...0 twice
+56,0.05,coset,0.05656163086483474,2.1070849472595282e-10,any guess (orthogonal gives no gain)
+56,0.05,coset_reject_zero,0.05656163086483474,2.1070849472595282e-10,any nonzero guess
+58,0.05,subspace_reject_zero,0.051046870356084004,1.90164410550154e-10,orthogonal guess (Stage 1 informed)
+58,0.05,subspace_accept_zero,0.05104687045116621,1.0,submit 0...0 twice
+58,0.05,coset,0.05104687045116621,9.508220562928582e-11,any guess (orthogonal gives no gain)
+58,0.05,coset_reject_zero,0.05104687045116621,9.508220562928582e-11,any nonzero guess
+60,0.05,subspace_reject_zero,0.04606979983246283,8.581168910405968e-11,orthogonal guess (Stage 1 informed)
+60,0.05,subspace_accept_zero,0.046069799875368675,1.0,submit 0...0 twice
+60,0.05,coset,0.046069799875368675,4.2905844631948206e-11,any guess (orthogonal gives no gain)
+60,0.05,coset_reject_zero,0.046069799875368675,4.2905844631948206e-11,any nonzero guess
+62,0.05,subspace_reject_zero,0.04157799401266289,3.8722524413188574e-11,orthogonal guess (Stage 1 informed)
+62,0.05,subspace_accept_zero,0.041577994032024154,1.0,submit 0...0 twice
+62,0.05,coset,0.041577994032024154,1.9361262224625868e-11,any guess (orthogonal gives no gain)
+62,0.05,coset_reject_zero,0.041577994032024154,1.9361262224625868e-11,any nonzero guess
+64,0.05,subspace_reject_zero,0.037524139426473126,1.7473539066378194e-11,orthogonal guess (Stage 1 informed)
+64,0.05,subspace_accept_zero,0.037524139435209894,1.0,submit 0...0 twice
+64,0.05,coset,0.037524139435209894,8.736769537257472e-12,any guess (orthogonal gives no gain)
+64,0.05,coset_reject_zero,0.037524139435209894,8.736769537257472e-12,any nonzero guess
+2,0.1,subspace_reject_zero,0.4366666666666667,0.4366666666666667,orthogonal guess (Stage 1 informed)
+2,0.1,subspace_accept_zero,0.8733333333333334,1.0,submit 0...0 twice
+2,0.1,coset,0.8733333333333334,0.4366666666666667,any guess (orthogonal gives no gain)
+2,0.1,coset_reject_zero,0.655,0.3275,any nonzero guess
+4,0.1,subspace_reject_zero,0.54366,0.23299714285714287,orthogonal guess (Stage 1 informed)
+4,0.1,subspace_accept_zero,0.72488,1.0,submit 0...0 twice
+4,0.1,coset,0.72488,0.18122,any guess (orthogonal gives no gain)
+4,0.1,coset_reject_zero,0.6795749999999999,0.16989374999999998,any nonzero guess
+6,0.1,subspace_reject_zero,0.5105652222222223,0.11528892114695342,orthogonal guess (Stage 1 informed)
+6,0.1,subspace_accept_zero,0.5835031111111112,1.0,submit 0...0 twice
+6,0.1,coset,0.5835031111111112,0.0729378888888889,any guess (orthogonal gives no gain)
+6,0.1,coset_reject_zero,0.574385875,0.071798234375,any nonzero guess
+8,0.1,subspace_reject_zero,0.43497106764705895,0.05137453554886523,orthogonal guess (Stage 1 informed)
+8,0.1,subspace_accept_zero,0.4639691388235295,1.0,submit 0...0 twice
+8,0.1,coset,0.4639691388235295,0.028998071176470595,any guess (orthogonal gives no gain)
+8,0.1,coset_reject_zero,0.4621567593750001,0.028884797460937507,any nonzero guess
+10,0.1,subspace_reject_zero,0.35690247403333347,0.02165161779849968,orthogonal guess (Stage 1 informed)
+10,0.1,subspace_accept_zero,0.3684154570666668,1.0,submit 0...0 twice
+10,0.1,coset,0.3684154570666668,0.011512983033333337,any guess (orthogonal gives no gain)
+10,0.1,coset_reject_zero,0.36805567634687514,0.011501739885839848,any nonzero guess
+12,0.1,subspace_reject_zero,0.2888836276662001,0.008890898164616808,orthogonal guess (Stage 1 informed)
+12,0.1,subspace_accept_zero,0.2934690820736001,1.0,submit 0...0 twice
+12,0.1,coset,0.2934690820736001,0.004585454407400002,any guess (orthogonal gives no gain)
+12,0.1,coset_reject_zero,0.2933974343484845,0.00458433491169507,any nonzero guess
+14,0.1,subspace_reject_zero,0.23291251099070143,0.0036112671097325213,orthogonal guess (Stage 1 informed)
+14,0.1,subspace_accept_zero,0.23474646777015576,1.0,submit 0...0 twice
+14,0.1,coset,0.23474646777015576,0.0018339567794543419,any guess (orthogonal gives no gain)
+14,0.1,coset_reject_zero,0.23473213998281628,0.0018338448436157522,any nonzero guess
+16,0.1,subspace_reject_zero,0.1877358309950271,0.0014610015229875155,orthogonal guess (Stage 1 informed)
+16,0.1,subspace_accept_zero,0.18847204994010563,1.0,submit 0...0 twice
+16,0.1,coset,0.18847204994010563,0.0007362189450785376,any guess (orthogonal gives no gain)
+16,0.1,coset_reject_zero,0.18846917408485142,0.0007362077112689509,any nonzero guess
+18,0.1,subspace_reject_zero,0.15145498150441827,0.0005904700166227292,orthogonal guess (Stage 1 informed)
+18,0.1,subspace_accept_zero,0.15175137090070873,1.0,submit 0...0 twice
+18,0.1,coset,0.15175137090070873,0.00029638939629044673,any guess (orthogonal gives no gain)
+18,0.1,coset_reject_zero,0.15175079201516908,0.0002963882656546271,any nonzero guess
+20,0.1,subspace_reject_zero,0.12231408886209993,0.0002386618644100049,orthogonal guess (Stage 1 informed)
+20,0.1,subspace_accept_zero,0.12243365297633464,1.0,submit 0...0 twice
+20,0.1,coset,0.12243365297633464,0.0001195641142347018,any guess (orthogonal gives no gain)
+20,0.1,coset_reject_zero,0.12243353621450434,0.0001195640002094769,any nonzero guess
+22,0.1,subspace_reject_zero,0.09886877276512218,9.650443761570106e-05,orthogonal guess (Stage 1 informed)
+22,0.1,subspace_accept_zero,0.09891707211674168,1.0,submit 0...0 twice
+22,0.1,coset,0.09891707211674168,4.8299351619502774e-05,any guess (orthogonal gives no gain)
+22,0.1,coset_reject_zero,0.0989170485330739,4.829934010403999e-05,any nonzero guess
+24,0.1,subspace_reject_zero,0.07997152556972617,3.903906777466493e-05,orthogonal guess (Stage 1 informed)
+24,0.1,subspace_accept_zero,0.07999105463579936,1.0,submit 0...0 twice
+24,0.1,coset,0.07999105463579936,1.9529066073193204e-05,any guess (orthogonal gives no gain)
+24,0.1,coset_reject_zero,0.07999104986796096,1.9529064909170157e-05,any nonzero guess
+26,0.1,subspace_reject_zero,0.06471708720569322,1.5798141869901864e-05,orthogonal guess (Stage 1 informed)
+26,0.1,subspace_accept_zero,0.06472498820523,1.0,submit 0...0 twice
+26,0.1,coset,0.06472498820523,7.90099953677124e-06,any guess (orthogonal gives no gain)
+26,0.1,coset_reject_zero,0.06472498724075251,7.900999419037172e-06,any nonzero guess
+28,0.1,subspace_reject_zero,0.05238940287784981,6.394800497163936e-06,orthogonal guess (Stage 1 informed)
+28,0.1,subspace_accept_zero,0.05239260066841795,1.0,submit 0...0 twice
+28,0.1,coset,0.05239260066841795,3.197790568140744e-06,any guess (orthogonal gives no gain)
+28,0.1,coset_reject_zero,0.052392600473240306,3.197790556228046e-06,any nonzero guess
+30,0.1,subspace_reject_zero,0.042419086718741256,2.588976578976905e-06,orthogonal guess (Stage 1 informed)
+30,0.1,subspace_accept_zero,0.042420381286041246,1.0,submit 0...0 twice
+30,0.1,coset,0.042420381286041246,1.2945672999890517e-06,any guess (orthogonal gives no gain)
+30,0.1,coset_reject_zero,0.04242038124653419,1.294567298783392e-06,any nonzero guess
+32,0.1,subspace_reject_zero,0.034351048665180135,1.0482948158499204e-06,orthogonal guess (Stage 1 informed)
+32,0.1,subspace_accept_zero,0.03435157282858389,1.0,submit 0...0 twice
+32,0.1,coset,0.03435157282858389,5.241634037564681e-07,any guess (orthogonal gives no gain)
+32,0.1,coset_reject_zero,0.03435157282058579,5.241634036344267e-07,any nonzero guess
+34,0.1,subspace_reject_zero,0.027820043835481326,4.244969419651746e-07,orthogonal guess (Stage 1 informed)
+34,0.1,subspace_accept_zero,0.027820256087190975,1.0,submit 0...0 twice
+34,0.1,coset,0.027820256087190975,2.1225170964958935e-07,any guess (orthogonal gives no gain)
+34,0.1,coset_reject_zero,0.027820256085571624,2.1225170963723468e-07,any nonzero guess
+36,0.1,subspace_reject_zero,0.022532042335708477,1.7190518481021085e-07,orthogonal guess (Stage 1 informed)
+36,0.1,subspace_accept_zero,0.02253212828895665,1.0,submit 0...0 twice
+36,0.1,coset,0.02253212828895665,8.595324817259464e-08,any guess (orthogonal gives no gain)
+36,0.1,coset_reject_zero,0.022532128288628762,8.595324817134385e-08,any nonzero guess
+38,0.1,subspace_reject_zero,0.018249841362280833,6.961748715821705e-08,orthogonal guess (Stage 1 informed)
+38,0.1,subspace_accept_zero,0.018249876171157198,1.0,submit 0...0 twice
+38,0.1,coset,0.018249876171157198,3.4808876364054103e-08,any guess (orthogonal gives no gain)
+38,0.1,coset_reject_zero,0.018249876171090806,3.480887636392747e-08,any nonzero guess
+40,0.1,subspace_reject_zero,0.01478180842166204,2.819403519565179e-08,orthogonal guess (Stage 1 informed)
+40,0.1,subspace_accept_zero,0.014781822518706527,1.0,submit 0...0 twice
+40,0.1,coset,0.014781822518706527,1.409704448576596e-08,any guess (orthogonal gives no gain)
+40,0.1,coset_reject_zero,0.014781822518693083,1.4097044485753139e-08,any nonzero guess
+42,0.1,subspace_reject_zero,0.0119729806013907,1.141831864570055e-08,orthogonal guess (Stage 1 informed)
+42,0.1,subspace_accept_zero,0.011972986310555468,1.0,submit 0...0 twice
+42,0.1,coset,0.011972986310555468,5.709164767530188e-09,any guess (orthogonal gives no gain)
+42,0.1,coset_reject_zero,0.011972986310552746,5.70916476752889e-09,any nonzero guess
+44,0.1,subspace_reject_zero,0.009697971092100272,4.62435187336201e-09,orthogonal guess (Stage 1 informed)
+44,0.1,subspace_accept_zero,0.00969797340427731,1.0,submit 0...0 twice
+44,0.1,coset,0.00969797340427731,2.312177039212539e-09,any guess (orthogonal gives no gain)
+44,0.1,coset_reject_zero,0.009697973404276758,2.3121770392124077e-09,any nonzero guess
+46,0.1,subspace_reject_zero,0.007855284547722498,1.8728455570458964e-09,orthogonal guess (Stage 1 informed)
+46,0.1,subspace_accept_zero,0.0078552854841455,1.0,submit 0...0 twice
+46,0.1,coset,0.0078552854841455,9.364230017835498e-10,any guess (orthogonal gives no gain)
+46,0.1,coset_reject_zero,0.007855285484145389,9.364230017835365e-10,any nonzero guess
+48,0.1,subspace_reject_zero,0.006362744287282454,7.584981808702214e-10,orthogonal guess (Stage 1 informed)
+48,0.1,subspace_accept_zero,0.0063627446665315895,1.0,submit 0...0 twice
+48,0.1,coset,0.0063627446665315895,3.7924913564512667e-10,any guess (orthogonal gives no gain)
+48,0.1,coset_reject_zero,0.006362744666531567,3.7924913564512533e-10,any nonzero guess
+50,0.1,subspace_reject_zero,0.0051538047024518,3.071906893763817e-10,orthogonal guess (Stage 1 informed)
+50,0.1,subspace_accept_zero,0.005153804856047154,1.0,submit 0...0 twice
+50,0.1,coset,0.005153804856047154,1.535953538431869e-10,any guess (orthogonal gives no gain)
+50,0.1,coset_reject_zero,0.0051538048560471495,1.5359535384318678e-10,any nonzero guess
+52,0.1,subspace_reject_zero,0.004174572694678528,1.244119594237968e-10,orthogonal guess (Stage 1 informed)
+52,0.1,subspace_accept_zero,0.00417457275688451,1.0,submit 0...0 twice
+52,0.1,coset,0.00417457275688451,6.220598156578108e-11,any guess (orthogonal gives no gain)
+52,0.1,coset_reject_zero,0.004174572756884509,6.220598156578107e-11,any nonzero guess
+54,0.1,subspace_reject_zero,0.003381399313716551,5.038677585904544e-11,orthogonal guess (Stage 1 informed)
+54,0.1,subspace_accept_zero,0.0033813993389099394,1.0,submit 0...0 twice
+54,0.1,coset,0.0033813993389099394,2.5193388304933454e-11,any guess (orthogonal gives no gain)
+54,0.1,coset_reject_zero,0.0033813993389099394,2.5193388304933454e-11,any nonzero guess
+56,0.1,subspace_reject_zero,0.002738931154837083,2.0406627242518733e-11,orthogonal guess (Stage 1 informed)
+56,0.1,subspace_accept_zero,0.0027389311650403967,1.0,submit 0...0 twice
+56,0.1,coset,0.0027389311650403967,1.0203313697279977e-11,any guess (orthogonal gives no gain)
+56,0.1,coset_reject_zero,0.0027389311650403967,1.0203313697279977e-11,any nonzero guess
+58,0.1,subspace_reject_zero,0.0022185330888427335,8.264679777288413e-12,orthogonal guess (Stage 1 informed)
+58,0.1,subspace_accept_zero,0.0022185330929750734,1.0,submit 0...0 twice
+58,0.1,coset,0.0022185330929750734,4.132339904038372e-12,any guess (orthogonal gives no gain)
+58,0.1,coset_reject_zero,0.0022185330929750734,4.132339904038372e-12,any nonzero guess
+60,0.1,subspace_reject_zero,0.0017970112278898145,3.3471942436252115e-12,orthogonal guess (Stage 1 informed)
+60,0.1,subspace_accept_zero,0.0017970112295634115,1.0,submit 0...0 twice
+60,0.1,coset,0.0017970112295634115,1.6735971249299231e-12,any guess (orthogonal gives no gain)
+60,0.1,coset_reject_zero,0.0017970112295634115,1.6735971249299231e-12,any nonzero guess
+62,0.1,subspace_reject_zero,0.0014555788072363653,1.3556134016798423e-12,orthogonal guess (Stage 1 informed)
+62,0.1,subspace_accept_zero,0.001455578807914172,1.0,submit 0...0 twice
+62,0.1,coset,0.001455578807914172,6.778067014711779e-13,any guess (orthogonal gives no gain)
+62,0.1,coset_reject_zero,0.001455578807914172,6.778067014711779e-13,any nonzero guess
+64,0.1,subspace_reject_zero,0.0011790186900554804,5.4902336084329e-13,orthogonal guess (Stage 1 informed)
+64,0.1,subspace_accept_zero,0.0011790186903299922,1.0,submit 0...0 twice
+64,0.1,coset,0.0011790186903299922,2.7451168054947447e-13,any guess (orthogonal gives no gain)
+64,0.1,coset_reject_zero,0.0011790186903299922,2.7451168054947447e-13,any nonzero guess

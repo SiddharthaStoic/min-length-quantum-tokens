@@ -1,0 +1,20 @@
+n,t,check,value,expectation
+4,1,step1: max |Q_xy - W Q_00 W^dagger|,0.0,should be 0
+4,1,step3: smallest eigenvalue of RHS - Q_00,0.029910714285713465,should be >= 0
+4,2,step1: max |Q_xy - W Q_00 W^dagger|,1.3552527156068805e-20,should be 0
+4,2,step3: smallest eigenvalue of RHS - Q_00,0.2660367675712269,should be >= 0
+4,,step4: max error of the spectral decomposition of G,1.1102230246251565e-16,should be 0
+6,,step4: max error of the spectral decomposition of G,0.0,should be 0
+8,,step4: max error of the spectral decomposition of G,2.220446049250313e-16,should be 0
+4,1,chain: exact optimum,0.9710204922473762,must increase down the chain
+4,1,chain: lambda_max(S),3.3058305313867664,must increase down the chain
+4,1,chain: step 5 bound,3.66097392157681,must increase down the chain
+4,1,chain: step 6 bound,4.671428571428572,must increase down the chain
+6,1,chain: exact optimum,0.8628603857799266,must increase down the chain
+6,1,chain: lambda_max(S),2.522425476693151,must increase down the chain
+6,1,chain: step 5 bound,2.6572339388398207,must increase down the chain
+6,1,chain: step 6 bound,3.207287933094385,must increase down the chain
+8,1,chain: exact optimum,0.6873343772694693,must increase down the chain
+8,1,chain: lambda_max(S),1.5487461809880179,must increase down the chain
+8,1,chain: step 5 bound,1.5920977460281223,must increase down the chain
+8,1,chain: step 6 bound,1.8384736942484268,must increase down the chain

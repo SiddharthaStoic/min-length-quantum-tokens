@@ -1,0 +1,11 @@
+check,trials,hits,expected_hits,probability,note
+stage1_original,200000,14,3.0517112470818013,4.1196795843641185e-06,P(14 or more) in that one cell
+two_sided_p_value_that_cell,200000,14,3.0517112470818013,4.1196795843641185e-06,
+any_of_300_bonferroni,,,,0.0012359038753092355,upper bound: a result this extreme somewhere among 300 comparisons; valid even though they are correlated
+any_of_300_if_independent,,,,0.0012351430032742083,Sidak
+stage1_all_six_n32_cells,1200000,30,18.310267482490808,0.007429701033479673,"the guess ignores p, so the six cells repeat the same experiment"
+stage1_other_five_n32_cells,1000000,16,15.258556235409005,0.7973096910812036,the six cells without the alarming one
+stage1_followup_fresh_10x,2000000,27,30.51711247081801,0.5871760343703507,already in stage1_followup.csv
+independent_first_200k,200000,1,3.0517112470818013,0.3850525684769148,Philox + sequential sampler; SFC64 guesses
+independent_5M,5000000,65,76.29278117704503,0.2078531794725879,rate 95% CI 1.020e-05 to 1.657e-05; exact 1.526e-05
+dependence_test_1M,1000000,12,15.258556235409005,0.08230261626262901,"chi-square, original guess vs separate-stream guess; separate-stream hits 17"

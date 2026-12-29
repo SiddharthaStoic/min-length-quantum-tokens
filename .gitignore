@@ -1,0 +1,24 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+.ipynb_checkpoints/
+
+# Secrets and local settings
+.env
+.claude/settings.local.json
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Downloaded papers (e.g. the ePrint 2026/2498 PDF). The poster is POSTER.md plus the PNG/SVG figures;
+# if you later add a PDF you do want to publish, un-ignore it with a line such as  !poster.pdf
+*.pdf
+papers/
