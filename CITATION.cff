@@ -3,7 +3,7 @@ message: "If you use this code or its results, please cite it as below."
 title: "On the Minimum Length of Self-Destructing Quantum Keys under Noise"
 type: software
 authors:
-  - family-names: "[FAMILY NAME]"
-    given-names: "[GIVEN NAME]"
+  - family-names: "Pundit"
+    given-names: "Siddhartha"
 date-released: 2026-12-29
 license: MIT
